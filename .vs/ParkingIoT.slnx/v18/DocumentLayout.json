@@ -1,0 +1,1038 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{ABE66B30-BD47-A7B2-B17B-5BA67959B026}|ApiGateway\\ApiGateway.csproj|c:\\users\\nouri\\desktop\\parking_iot-main\\apigateway\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABE66B30-BD47-A7B2-B17B-5BA67959B026}|ApiGateway\\ApiGateway.csproj|solutionrelative:apigateway\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6ED8A17F-3B25-7BC9-70F2-F8A9DCFD648A}|ServicePlaces\\ServicePlaces.csproj|c:\\users\\nouri\\desktop\\parking_iot-main\\serviceplaces\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6ED8A17F-3B25-7BC9-70F2-F8A9DCFD648A}|ServicePlaces\\ServicePlaces.csproj|solutionrelative:serviceplaces\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B38BF23-4C97-A8A4-7616-EC6A77BB0D6B}|Subscriber\\Subscriber.csproj|c:\\users\\nouri\\desktop\\parking_iot-main\\subscriber\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B38BF23-4C97-A8A4-7616-EC6A77BB0D6B}|Subscriber\\Subscriber.csproj|solutionrelative:subscriber\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B38BF23-4C97-A8A4-7616-EC6A77BB0D6B}|Subscriber\\Subscriber.csproj|c:\\users\\nouri\\desktop\\parking_iot-main\\subscriber\\subscriber.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{4B38BF23-4C97-A8A4-7616-EC6A77BB0D6B}|Subscriber\\Subscriber.csproj|solutionrelative:subscriber\\subscriber.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABE66B30-BD47-A7B2-B17B-5BA67959B026}|ApiGateway\\ApiGateway.csproj|c:\\users\\nouri\\desktop\\parking_iot-main\\apigateway\\apigateway.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{ABE66B30-BD47-A7B2-B17B-5BA67959B026}|ApiGateway\\ApiGateway.csproj|solutionrelative:apigateway\\apigateway.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15D395CB-FC47-DA89-5BA5-B0168787F9A4}|ParkingGrpc\\ParkingGrpc.csproj|c:\\users\\nouri\\desktop\\parking_iot-main\\parkinggrpc\\parkinggrpc.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{15D395CB-FC47-DA89-5BA5-B0168787F9A4}|ParkingGrpc\\ParkingGrpc.csproj|solutionrelative:parkinggrpc\\parkinggrpc.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6ED8A17F-3B25-7BC9-70F2-F8A9DCFD648A}|ServicePlaces\\ServicePlaces.csproj|c:\\users\\nouri\\desktop\\parking_iot-main\\serviceplaces\\serviceplaces.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{6ED8A17F-3B25-7BC9-70F2-F8A9DCFD648A}|ServicePlaces\\ServicePlaces.csproj|solutionrelative:serviceplaces\\serviceplaces.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A27A7D4A-991A-37A4-F1F1-64667A57319D}|CapteurSimule\\CapteurSimule.csproj|c:\\users\\nouri\\desktop\\parking_iot-main\\capteursimule\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A27A7D4A-991A-37A4-F1F1-64667A57319D}|CapteurSimule\\CapteurSimule.csproj|solutionrelative:capteursimule\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15D395CB-FC47-DA89-5BA5-B0168787F9A4}|ParkingGrpc\\ParkingGrpc.csproj|c:\\users\\nouri\\desktop\\parking_iot-main\\parkinggrpc\\services\\placegrpcservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15D395CB-FC47-DA89-5BA5-B0168787F9A4}|ParkingGrpc\\ParkingGrpc.csproj|solutionrelative:parkinggrpc\\services\\placegrpcservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15D395CB-FC47-DA89-5BA5-B0168787F9A4}|ParkingGrpc\\ParkingGrpc.csproj|c:\\users\\nouri\\desktop\\parking_iot-main\\parkinggrpc\\services\\placeeventservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15D395CB-FC47-DA89-5BA5-B0168787F9A4}|ParkingGrpc\\ParkingGrpc.csproj|solutionrelative:parkinggrpc\\services\\placeeventservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15D395CB-FC47-DA89-5BA5-B0168787F9A4}|ParkingGrpc\\ParkingGrpc.csproj|c:\\users\\nouri\\desktop\\parking_iot-main\\parkinggrpc\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{15D395CB-FC47-DA89-5BA5-B0168787F9A4}|ParkingGrpc\\ParkingGrpc.csproj|solutionrelative:parkinggrpc\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B38BF23-4C97-A8A4-7616-EC6A77BB0D6B}|Subscriber\\Subscriber.csproj|c:\\users\\nouri\\desktop\\parking_iot-main\\subscriber\\services\\subscriberservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B38BF23-4C97-A8A4-7616-EC6A77BB0D6B}|Subscriber\\Subscriber.csproj|solutionrelative:subscriber\\services\\subscriberservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6ED8A17F-3B25-7BC9-70F2-F8A9DCFD648A}|ServicePlaces\\ServicePlaces.csproj|c:\\users\\nouri\\desktop\\parking_iot-main\\serviceplaces\\services\\mqttbackgroundservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6ED8A17F-3B25-7BC9-70F2-F8A9DCFD648A}|ServicePlaces\\ServicePlaces.csproj|solutionrelative:serviceplaces\\services\\mqttbackgroundservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EB59439-FE56-B476-6362-5159F1C38A2F}|ClientConsole\\ClientConsole.csproj|c:\\users\\nouri\\desktop\\parking_iot-main\\clientconsole\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EB59439-FE56-B476-6362-5159F1C38A2F}|ClientConsole\\ClientConsole.csproj|solutionrelative:clientconsole\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Safe maryem\\source\\repos\\TP8-ParkingIoT\\Subscriber\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Safe maryem\\source\\repos\\TP8-ParkingIoT\\Subscriber\\Services\\SubscriberService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Safe maryem\\source\\repos\\TP8-ParkingIoT\\CapteurSimule\\Services\\CapteurService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Safe maryem\\source\\repos\\TP8-ParkingIoT\\CapteurSimule\\Models\\PlaceEtat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Safe maryem\\source\\repos\\TP8-ParkingIoT\\CapteurSimule\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Safe maryem\\source\\repos\\TP8-ParkingIoT\\CapteurSimule\\BenchmarkRest(int||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{165D1A1C-D496-0957-B164-236AB79A9952}|ServiceNotifications\\ServiceNotifications.csproj|c:\\users\\nouri\\desktop\\parking_iot-main\\servicenotifications\\controllers\\statuscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{165D1A1C-D496-0957-B164-236AB79A9952}|ServiceNotifications\\ServiceNotifications.csproj|solutionrelative:servicenotifications\\controllers\\statuscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABE66B30-BD47-A7B2-B17B-5BA67959B026}|ApiGateway\\ApiGateway.csproj|c:\\users\\nouri\\desktop\\parking_iot-main\\apigateway\\services\\proxyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABE66B30-BD47-A7B2-B17B-5BA67959B026}|ApiGateway\\ApiGateway.csproj|solutionrelative:apigateway\\services\\proxyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABE66B30-BD47-A7B2-B17B-5BA67959B026}|ApiGateway\\ApiGateway.csproj|c:\\users\\nouri\\desktop\\parking_iot-main\\apigateway\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{ABE66B30-BD47-A7B2-B17B-5BA67959B026}|ApiGateway\\ApiGateway.csproj|solutionrelative:apigateway\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6ED8A17F-3B25-7BC9-70F2-F8A9DCFD648A}|ServicePlaces\\ServicePlaces.csproj|c:\\users\\nouri\\desktop\\parking_iot-main\\serviceplaces\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6ED8A17F-3B25-7BC9-70F2-F8A9DCFD648A}|ServicePlaces\\ServicePlaces.csproj|solutionrelative:serviceplaces\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABE66B30-BD47-A7B2-B17B-5BA67959B026}|ApiGateway\\ApiGateway.csproj|c:\\users\\nouri\\desktop\\parking_iot-main\\apigateway\\apigateway.http||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{ABE66B30-BD47-A7B2-B17B-5BA67959B026}|ApiGateway\\ApiGateway.csproj|solutionrelative:apigateway\\apigateway.http||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6ED8A17F-3B25-7BC9-70F2-F8A9DCFD648A}|ServicePlaces\\ServicePlaces.csproj|c:\\users\\nouri\\desktop\\parking_iot-main\\serviceplaces\\models\\etatplacemessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6ED8A17F-3B25-7BC9-70F2-F8A9DCFD648A}|ServicePlaces\\ServicePlaces.csproj|solutionrelative:serviceplaces\\models\\etatplacemessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6ED8A17F-3B25-7BC9-70F2-F8A9DCFD648A}|ServicePlaces\\ServicePlaces.csproj|c:\\users\\nouri\\desktop\\parking_iot-main\\serviceplaces\\services\\placerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6ED8A17F-3B25-7BC9-70F2-F8A9DCFD648A}|ServicePlaces\\ServicePlaces.csproj|solutionrelative:serviceplaces\\services\\placerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6ED8A17F-3B25-7BC9-70F2-F8A9DCFD648A}|ServicePlaces\\ServicePlaces.csproj|c:\\users\\nouri\\desktop\\parking_iot-main\\serviceplaces\\services\\iplacerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6ED8A17F-3B25-7BC9-70F2-F8A9DCFD648A}|ServicePlaces\\ServicePlaces.csproj|solutionrelative:serviceplaces\\services\\iplacerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{165D1A1C-D496-0957-B164-236AB79A9952}|ServiceNotifications\\ServiceNotifications.csproj|c:\\users\\nouri\\desktop\\parking_iot-main\\servicenotifications\\controllers\\notificationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{165D1A1C-D496-0957-B164-236AB79A9952}|ServiceNotifications\\ServiceNotifications.csproj|solutionrelative:servicenotifications\\controllers\\notificationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6ED8A17F-3B25-7BC9-70F2-F8A9DCFD648A}|ServicePlaces\\ServicePlaces.csproj|c:\\users\\nouri\\desktop\\parking_iot-main\\serviceplaces\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6ED8A17F-3B25-7BC9-70F2-F8A9DCFD648A}|ServicePlaces\\ServicePlaces.csproj|solutionrelative:serviceplaces\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6ED8A17F-3B25-7BC9-70F2-F8A9DCFD648A}|ServicePlaces\\ServicePlaces.csproj|c:\\users\\nouri\\desktop\\parking_iot-main\\serviceplaces\\serviceplaces.http||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{6ED8A17F-3B25-7BC9-70F2-F8A9DCFD648A}|ServicePlaces\\ServicePlaces.csproj|solutionrelative:serviceplaces\\serviceplaces.http||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6ED8A17F-3B25-7BC9-70F2-F8A9DCFD648A}|ServicePlaces\\ServicePlaces.csproj|c:\\users\\nouri\\desktop\\parking_iot-main\\serviceplaces\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6ED8A17F-3B25-7BC9-70F2-F8A9DCFD648A}|ServicePlaces\\ServicePlaces.csproj|solutionrelative:serviceplaces\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6ED8A17F-3B25-7BC9-70F2-F8A9DCFD648A}|ServicePlaces\\ServicePlaces.csproj|c:\\users\\nouri\\desktop\\parking_iot-main\\serviceplaces\\services\\alerterabbitmqservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6ED8A17F-3B25-7BC9-70F2-F8A9DCFD648A}|ServicePlaces\\ServicePlaces.csproj|solutionrelative:serviceplaces\\services\\alerterabbitmqservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B260CB7F-651A-A96D-9540-6083FDA075C0}|ParkingConsole\\ParkingConsole.csproj|c:\\users\\nouri\\desktop\\parking_iot-main\\parkingconsole\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B260CB7F-651A-A96D-9540-6083FDA075C0}|ParkingConsole\\ParkingConsole.csproj|solutionrelative:parkingconsole\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{165D1A1C-D496-0957-B164-236AB79A9952}|ServiceNotifications\\ServiceNotifications.csproj|c:\\users\\nouri\\desktop\\parking_iot-main\\servicenotifications\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{165D1A1C-D496-0957-B164-236AB79A9952}|ServiceNotifications\\ServiceNotifications.csproj|solutionrelative:servicenotifications\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{165D1A1C-D496-0957-B164-236AB79A9952}|ServiceNotifications\\ServiceNotifications.csproj|c:\\users\\nouri\\desktop\\parking_iot-main\\servicenotifications\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{165D1A1C-D496-0957-B164-236AB79A9952}|ServiceNotifications\\ServiceNotifications.csproj|solutionrelative:servicenotifications\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABE66B30-BD47-A7B2-B17B-5BA67959B026}|ApiGateway\\ApiGateway.csproj|c:\\users\\nouri\\desktop\\parking_iot-main\\apigateway\\controllers\\gatewaycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABE66B30-BD47-A7B2-B17B-5BA67959B026}|ApiGateway\\ApiGateway.csproj|solutionrelative:apigateway\\controllers\\gatewaycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABE66B30-BD47-A7B2-B17B-5BA67959B026}|ApiGateway\\ApiGateway.csproj|c:\\users\\nouri\\desktop\\parking_iot-main\\apigateway\\services\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABE66B30-BD47-A7B2-B17B-5BA67959B026}|ApiGateway\\ApiGateway.csproj|solutionrelative:apigateway\\services\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6ED8A17F-3B25-7BC9-70F2-F8A9DCFD648A}|ServicePlaces\\ServicePlaces.csproj|c:\\users\\nouri\\desktop\\parking_iot-main\\serviceplaces\\models\\place.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6ED8A17F-3B25-7BC9-70F2-F8A9DCFD648A}|ServicePlaces\\ServicePlaces.csproj|solutionrelative:serviceplaces\\models\\place.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{165D1A1C-D496-0957-B164-236AB79A9952}|ServiceNotifications\\ServiceNotifications.csproj|c:\\users\\nouri\\desktop\\parking_iot-main\\servicenotifications\\services\\notificationconsumerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{165D1A1C-D496-0957-B164-236AB79A9952}|ServiceNotifications\\ServiceNotifications.csproj|solutionrelative:servicenotifications\\services\\notificationconsumerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18762F5B-4157-548F-FD0F-D42A2CC131F6}|ServiceQualite\\ServiceQualite.csproj|c:\\users\\nouri\\desktop\\parking_iot-main\\servicequalite\\servicequalite.http||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{18762F5B-4157-548F-FD0F-D42A2CC131F6}|ServiceQualite\\ServiceQualite.csproj|solutionrelative:servicequalite\\servicequalite.http||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18762F5B-4157-548F-FD0F-D42A2CC131F6}|ServiceQualite\\ServiceQualite.csproj|c:\\users\\nouri\\desktop\\parking_iot-main\\servicequalite\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18762F5B-4157-548F-FD0F-D42A2CC131F6}|ServiceQualite\\ServiceQualite.csproj|solutionrelative:servicequalite\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{165D1A1C-D496-0957-B164-236AB79A9952}|ServiceNotifications\\ServiceNotifications.csproj|c:\\users\\nouri\\desktop\\parking_iot-main\\servicenotifications\\services\\notificationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{165D1A1C-D496-0957-B164-236AB79A9952}|ServiceNotifications\\ServiceNotifications.csproj|solutionrelative:servicenotifications\\services\\notificationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18762F5B-4157-548F-FD0F-D42A2CC131F6}|ServiceQualite\\ServiceQualite.csproj|c:\\users\\nouri\\desktop\\parking_iot-main\\servicequalite\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{18762F5B-4157-548F-FD0F-D42A2CC131F6}|ServiceQualite\\ServiceQualite.csproj|solutionrelative:servicequalite\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{165D1A1C-D496-0957-B164-236AB79A9952}|ServiceNotifications\\ServiceNotifications.csproj|c:\\users\\nouri\\desktop\\parking_iot-main\\servicenotifications\\services\\inotificationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{165D1A1C-D496-0957-B164-236AB79A9952}|ServiceNotifications\\ServiceNotifications.csproj|solutionrelative:servicenotifications\\services\\inotificationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{165D1A1C-D496-0957-B164-236AB79A9952}|ServiceNotifications\\ServiceNotifications.csproj|c:\\users\\nouri\\desktop\\parking_iot-main\\servicenotifications\\models\\alertemessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{165D1A1C-D496-0957-B164-236AB79A9952}|ServiceNotifications\\ServiceNotifications.csproj|solutionrelative:servicenotifications\\models\\alertemessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18762F5B-4157-548F-FD0F-D42A2CC131F6}|ServiceQualite\\ServiceQualite.csproj|c:\\users\\nouri\\desktop\\parking_iot-main\\servicequalite\\servicequalite.csproj.backup.tmp||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{18762F5B-4157-548F-FD0F-D42A2CC131F6}|ServiceQualite\\ServiceQualite.csproj|solutionrelative:servicequalite\\servicequalite.csproj.backup.tmp||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18762F5B-4157-548F-FD0F-D42A2CC131F6}|ServiceQualite\\ServiceQualite.csproj|c:\\users\\nouri\\desktop\\parking_iot-main\\servicequalite\\services\\mqttqualiteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18762F5B-4157-548F-FD0F-D42A2CC131F6}|ServiceQualite\\ServiceQualite.csproj|solutionrelative:servicequalite\\services\\mqttqualiteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18762F5B-4157-548F-FD0F-D42A2CC131F6}|ServiceQualite\\ServiceQualite.csproj|c:\\users\\nouri\\desktop\\parking_iot-main\\servicequalite\\services\\qualiterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18762F5B-4157-548F-FD0F-D42A2CC131F6}|ServiceQualite\\ServiceQualite.csproj|solutionrelative:servicequalite\\services\\qualiterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A27A7D4A-991A-37A4-F1F1-64667A57319D}|CapteurSimule\\CapteurSimule.csproj|c:\\users\\nouri\\desktop\\parking_iot-main\\capteursimule\\services\\capteurservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A27A7D4A-991A-37A4-F1F1-64667A57319D}|CapteurSimule\\CapteurSimule.csproj|solutionrelative:capteursimule\\services\\capteurservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A27A7D4A-991A-37A4-F1F1-64667A57319D}|CapteurSimule\\CapteurSimule.csproj|c:\\users\\nouri\\desktop\\parking_iot-main\\capteursimule\\models\\placeetat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A27A7D4A-991A-37A4-F1F1-64667A57319D}|CapteurSimule\\CapteurSimule.csproj|solutionrelative:capteursimule\\models\\placeetat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18762F5B-4157-548F-FD0F-D42A2CC131F6}|ServiceQualite\\ServiceQualite.csproj|c:\\users\\nouri\\desktop\\parking_iot-main\\servicequalite\\services\\iqualiterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18762F5B-4157-548F-FD0F-D42A2CC131F6}|ServiceQualite\\ServiceQualite.csproj|solutionrelative:servicequalite\\services\\iqualiterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18762F5B-4157-548F-FD0F-D42A2CC131F6}|ServiceQualite\\ServiceQualite.csproj|c:\\users\\nouri\\desktop\\parking_iot-main\\servicequalite\\controllers\\qualitecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18762F5B-4157-548F-FD0F-D42A2CC131F6}|ServiceQualite\\ServiceQualite.csproj|solutionrelative:servicequalite\\controllers\\qualitecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18762F5B-4157-548F-FD0F-D42A2CC131F6}|ServiceQualite\\ServiceQualite.csproj|c:\\users\\nouri\\desktop\\parking_iot-main\\servicequalite\\models\\donneesqualite.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18762F5B-4157-548F-FD0F-D42A2CC131F6}|ServiceQualite\\ServiceQualite.csproj|solutionrelative:servicequalite\\models\\donneesqualite.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6ED8A17F-3B25-7BC9-70F2-F8A9DCFD648A}|ServicePlaces\\ServicePlaces.csproj|c:\\users\\nouri\\desktop\\parking_iot-main\\serviceplaces\\controllers\\placecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6ED8A17F-3B25-7BC9-70F2-F8A9DCFD648A}|ServicePlaces\\ServicePlaces.csproj|solutionrelative:serviceplaces\\controllers\\placecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABE66B30-BD47-A7B2-B17B-5BA67959B026}|ApiGateway\\ApiGateway.csproj|c:\\users\\nouri\\desktop\\parking_iot-main\\apigateway\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABE66B30-BD47-A7B2-B17B-5BA67959B026}|ApiGateway\\ApiGateway.csproj|solutionrelative:apigateway\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABE66B30-BD47-A7B2-B17B-5BA67959B026}|ApiGateway\\ApiGateway.csproj|c:\\users\\nouri\\desktop\\parking_iot-main\\apigateway\\middleware\\jwtauthenticationmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABE66B30-BD47-A7B2-B17B-5BA67959B026}|ApiGateway\\ApiGateway.csproj|solutionrelative:apigateway\\middleware\\jwtauthenticationmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABE66B30-BD47-A7B2-B17B-5BA67959B026}|ApiGateway\\ApiGateway.csproj|c:\\users\\nouri\\desktop\\parking_iot-main\\apigateway\\middleware\\ratelimitingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABE66B30-BD47-A7B2-B17B-5BA67959B026}|ApiGateway\\ApiGateway.csproj|solutionrelative:apigateway\\middleware\\ratelimitingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABE66B30-BD47-A7B2-B17B-5BA67959B026}|ApiGateway\\ApiGateway.csproj|c:\\users\\nouri\\desktop\\parking_iot-main\\apigateway\\middleware\\authenticationmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABE66B30-BD47-A7B2-B17B-5BA67959B026}|ApiGateway\\ApiGateway.csproj|solutionrelative:apigateway\\middleware\\authenticationmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18762F5B-4157-548F-FD0F-D42A2CC131F6}|ServiceQualite\\ServiceQualite.csproj|c:\\users\\nouri\\desktop\\parking_iot-main\\servicequalite\\controllers\\statuscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18762F5B-4157-548F-FD0F-D42A2CC131F6}|ServiceQualite\\ServiceQualite.csproj|solutionrelative:servicequalite\\controllers\\statuscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15D395CB-FC47-DA89-5BA5-B0168787F9A4}|ParkingGrpc\\ParkingGrpc.csproj|c:\\users\\nouri\\desktop\\parking_iot-main\\parkinggrpc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15D395CB-FC47-DA89-5BA5-B0168787F9A4}|ParkingGrpc\\ParkingGrpc.csproj|solutionrelative:parkinggrpc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\nouri\\Desktop\\parking_iot-main\\ServiceHistorique\\Models\\ParkingEventDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ServiceHistorique\\Models\\ParkingEventDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\nouri\\Desktop\\parking_iot-main\\ServiceHistorique\\Services\\HistoriqueConsumerService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ServiceHistorique\\Services\\HistoriqueConsumerService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\nouri\\Desktop\\parking_iot-main\\ServiceHistorique\\Services\\HistoriqueRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ServiceHistorique\\Services\\HistoriqueRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "HistoriqueConsumerService.cs",
+              "DocumentMoniker": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ServiceHistorique\\Services\\HistoriqueConsumerService.cs",
+              "RelativeDocumentMoniker": "ServiceHistorique\\Services\\HistoriqueConsumerService.cs",
+              "ToolTip": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ServiceHistorique\\Services\\HistoriqueConsumerService.cs",
+              "RelativeToolTip": "ServiceHistorique\\Services\\HistoriqueConsumerService.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAgwCwAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T12:29:28.755Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\CapteurSimule\\Program.cs",
+              "RelativeDocumentMoniker": "CapteurSimule\\Program.cs",
+              "ToolTip": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\CapteurSimule\\Program.cs",
+              "RelativeToolTip": "CapteurSimule\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T16:46:18.617Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ParkingGrpc.csproj",
+              "DocumentMoniker": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ParkingGrpc\\ParkingGrpc.csproj",
+              "RelativeDocumentMoniker": "ParkingGrpc\\ParkingGrpc.csproj",
+              "ToolTip": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ParkingGrpc\\ParkingGrpc.csproj",
+              "RelativeToolTip": "ParkingGrpc\\ParkingGrpc.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-20T13:48:55.633Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ServicePlaces.csproj",
+              "DocumentMoniker": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ServicePlaces\\ServicePlaces.csproj",
+              "RelativeDocumentMoniker": "ServicePlaces\\ServicePlaces.csproj",
+              "ToolTip": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ServicePlaces\\ServicePlaces.csproj",
+              "RelativeToolTip": "ServicePlaces\\ServicePlaces.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-12T11:17:51.242Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ApiGateway.csproj",
+              "DocumentMoniker": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ApiGateway\\ApiGateway.csproj",
+              "RelativeDocumentMoniker": "ApiGateway\\ApiGateway.csproj",
+              "ToolTip": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ApiGateway\\ApiGateway.csproj",
+              "RelativeToolTip": "ApiGateway\\ApiGateway.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-09T22:15:01.507Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ApiGateway\\Program.cs",
+              "RelativeDocumentMoniker": "ApiGateway\\Program.cs",
+              "ToolTip": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ApiGateway\\Program.cs",
+              "RelativeToolTip": "ApiGateway\\Program.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAAC8AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T22:15:46.179Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "ParkingEventDto.cs",
+              "DocumentMoniker": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ServiceHistorique\\Models\\ParkingEventDto.cs",
+              "RelativeDocumentMoniker": "ServiceHistorique\\Models\\ParkingEventDto.cs",
+              "ToolTip": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ServiceHistorique\\Models\\ParkingEventDto.cs",
+              "RelativeToolTip": "ServiceHistorique\\Models\\ParkingEventDto.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAYwAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T13:29:27.985Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Subscriber.csproj",
+              "DocumentMoniker": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\Subscriber\\Subscriber.csproj",
+              "RelativeDocumentMoniker": "Subscriber\\Subscriber.csproj",
+              "ToolTip": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\Subscriber\\Subscriber.csproj",
+              "RelativeToolTip": "Subscriber\\Subscriber.csproj",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-26T10:24:55.573Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\Subscriber\\Program.cs",
+              "RelativeDocumentMoniker": "Subscriber\\Program.cs",
+              "ToolTip": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\Subscriber\\Program.cs",
+              "RelativeToolTip": "Subscriber\\Program.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T16:49:27.239Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ServicePlaces\\Program.cs",
+              "RelativeDocumentMoniker": "ServicePlaces\\Program.cs",
+              "ToolTip": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ServicePlaces\\Program.cs",
+              "RelativeToolTip": "ServicePlaces\\Program.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAiwBYAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T13:56:57.151Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "HistoriqueRepository.cs",
+              "DocumentMoniker": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ServiceHistorique\\Services\\HistoriqueRepository.cs",
+              "RelativeDocumentMoniker": "ServiceHistorique\\Services\\HistoriqueRepository.cs",
+              "ToolTip": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ServiceHistorique\\Services\\HistoriqueRepository.cs",
+              "RelativeToolTip": "ServiceHistorique\\Services\\HistoriqueRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T12:29:33.921Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ApiGateway.http",
+              "DocumentMoniker": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ApiGateway\\ApiGateway.http",
+              "RelativeDocumentMoniker": "ApiGateway\\ApiGateway.http",
+              "ToolTip": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ApiGateway\\ApiGateway.http",
+              "RelativeToolTip": "ApiGateway\\ApiGateway.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-05-13T21:15:20.438Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ServicePlaces\\appsettings.json",
+              "RelativeDocumentMoniker": "ServicePlaces\\appsettings.json",
+              "ToolTip": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ServicePlaces\\appsettings.json",
+              "RelativeToolTip": "ServicePlaces\\appsettings.json",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABsAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-29T13:57:14.063Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ParkingGrpc\\appsettings.json",
+              "RelativeDocumentMoniker": "ParkingGrpc\\appsettings.json",
+              "ToolTip": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ParkingGrpc\\appsettings.json",
+              "RelativeToolTip": "ParkingGrpc\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-26T11:02:20.476Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PlaceEventService.cs",
+              "DocumentMoniker": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ParkingGrpc\\Services\\PlaceEventService.cs",
+              "RelativeDocumentMoniker": "ParkingGrpc\\Services\\PlaceEventService.cs",
+              "ToolTip": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ParkingGrpc\\Services\\PlaceEventService.cs",
+              "RelativeToolTip": "ParkingGrpc\\Services\\PlaceEventService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAiwCAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T11:11:16.36Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "EtatPlaceMessage.cs",
+              "DocumentMoniker": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ServicePlaces\\Models\\EtatPlaceMessage.cs",
+              "RelativeDocumentMoniker": "ServicePlaces\\Models\\EtatPlaceMessage.cs",
+              "ToolTip": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ServicePlaces\\Models\\EtatPlaceMessage.cs",
+              "RelativeToolTip": "ServicePlaces\\Models\\EtatPlaceMessage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T13:53:29.162Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MqttBackgroundService.cs",
+              "DocumentMoniker": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ServicePlaces\\Services\\MqttBackgroundService.cs",
+              "RelativeDocumentMoniker": "ServicePlaces\\Services\\MqttBackgroundService.cs",
+              "ToolTip": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ServicePlaces\\Services\\MqttBackgroundService.cs",
+              "RelativeToolTip": "ServicePlaces\\Services\\MqttBackgroundService.cs",
+              "ViewState": "AgIAAHYAAAAAAAAAAAAYwH4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T13:55:40.951Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PlaceGrpcService.cs",
+              "DocumentMoniker": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ParkingGrpc\\Services\\PlaceGrpcService.cs",
+              "RelativeDocumentMoniker": "ParkingGrpc\\Services\\PlaceGrpcService.cs",
+              "ToolTip": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ParkingGrpc\\Services\\PlaceGrpcService.cs",
+              "RelativeToolTip": "ParkingGrpc\\Services\\PlaceGrpcService.cs",
+              "ViewState": "AgIAAIQAAAAAAAAAAAAywI8AAABgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T18:34:53.567Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ClientConsole\\Program.cs",
+              "RelativeDocumentMoniker": "ClientConsole\\Program.cs",
+              "ToolTip": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ClientConsole\\Program.cs",
+              "RelativeToolTip": "ClientConsole\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABQAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T22:32:00.477Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "StatusController.cs",
+              "DocumentMoniker": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ServiceNotifications\\Controllers\\StatusController.cs",
+              "RelativeDocumentMoniker": "ServiceNotifications\\Controllers\\StatusController.cs",
+              "ToolTip": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ServiceNotifications\\Controllers\\StatusController.cs",
+              "RelativeToolTip": "ServiceNotifications\\Controllers\\StatusController.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAowBAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T22:28:28.614Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "SubscriberService.cs",
+              "DocumentMoniker": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\Subscriber\\Services\\SubscriberService.cs",
+              "RelativeDocumentMoniker": "Subscriber\\Services\\SubscriberService.cs",
+              "ToolTip": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\Subscriber\\Services\\SubscriberService.cs",
+              "RelativeToolTip": "Subscriber\\Services\\SubscriberService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T16:48:44.69Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ApiGateway\\appsettings.json",
+              "RelativeDocumentMoniker": "ApiGateway\\appsettings.json",
+              "ToolTip": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ApiGateway\\appsettings.json",
+              "RelativeToolTip": "ApiGateway\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-09T22:12:21.564Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ProxyService.cs",
+              "DocumentMoniker": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ApiGateway\\Services\\ProxyService.cs",
+              "RelativeDocumentMoniker": "ApiGateway\\Services\\ProxyService.cs",
+              "ToolTip": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ApiGateway\\Services\\ProxyService.cs",
+              "RelativeToolTip": "ApiGateway\\Services\\ProxyService.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwEUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T22:14:35.829Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "PlaceRepository.cs",
+              "DocumentMoniker": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ServicePlaces\\Services\\PlaceRepository.cs",
+              "RelativeDocumentMoniker": "ServicePlaces\\Services\\PlaceRepository.cs",
+              "ToolTip": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ServicePlaces\\Services\\PlaceRepository.cs",
+              "RelativeToolTip": "ServicePlaces\\Services\\PlaceRepository.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAAAFUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T13:55:01.404Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "IPlaceRepository.cs",
+              "DocumentMoniker": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ServicePlaces\\Services\\IPlaceRepository.cs",
+              "RelativeDocumentMoniker": "ServicePlaces\\Services\\IPlaceRepository.cs",
+              "ToolTip": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ServicePlaces\\Services\\IPlaceRepository.cs",
+              "RelativeToolTip": "ServicePlaces\\Services\\IPlaceRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T13:54:31.653Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "NotificationController.cs",
+              "DocumentMoniker": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ServiceNotifications\\Controllers\\NotificationController.cs",
+              "RelativeDocumentMoniker": "ServiceNotifications\\Controllers\\NotificationController.cs",
+              "ToolTip": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ServiceNotifications\\Controllers\\NotificationController.cs",
+              "RelativeToolTip": "ServiceNotifications\\Controllers\\NotificationController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T22:26:21.945Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ServicePlaces\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "ServicePlaces\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ServicePlaces\\Properties\\launchSettings.json",
+              "RelativeToolTip": "ServicePlaces\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-13T21:21:49.677Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ServicePlaces.http",
+              "DocumentMoniker": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ServicePlaces\\ServicePlaces.http",
+              "RelativeDocumentMoniker": "ServicePlaces\\ServicePlaces.http",
+              "ToolTip": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ServicePlaces\\ServicePlaces.http",
+              "RelativeToolTip": "ServicePlaces\\ServicePlaces.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-05-13T19:48:21.274Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ServicePlaces\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "ServicePlaces\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ServicePlaces\\appsettings.Development.json",
+              "RelativeToolTip": "ServicePlaces\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-13T21:11:07.019Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "AlerteRabbitMqService.cs",
+              "DocumentMoniker": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ServicePlaces\\Services\\AlerteRabbitMqService.cs",
+              "RelativeDocumentMoniker": "ServicePlaces\\Services\\AlerteRabbitMqService.cs",
+              "ToolTip": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ServicePlaces\\Services\\AlerteRabbitMqService.cs",
+              "RelativeToolTip": "ServicePlaces\\Services\\AlerteRabbitMqService.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAkwCwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T21:48:38.473Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ParkingConsole\\Program.cs",
+              "RelativeDocumentMoniker": "ParkingConsole\\Program.cs",
+              "ToolTip": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ParkingConsole\\Program.cs",
+              "RelativeToolTip": "ParkingConsole\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIIAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T21:02:47.993Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ServiceNotifications\\appsettings.json",
+              "RelativeDocumentMoniker": "ServiceNotifications\\appsettings.json",
+              "ToolTip": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ServiceNotifications\\appsettings.json",
+              "RelativeToolTip": "ServiceNotifications\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-09T22:09:22.418Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ServiceNotifications\\Program.cs",
+              "RelativeDocumentMoniker": "ServiceNotifications\\Program.cs",
+              "ToolTip": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ServiceNotifications\\Program.cs",
+              "RelativeToolTip": "ServiceNotifications\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T22:27:51.435Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "GatewayController.cs",
+              "DocumentMoniker": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ApiGateway\\Controllers\\GatewayController.cs",
+              "RelativeDocumentMoniker": "ApiGateway\\Controllers\\GatewayController.cs",
+              "ToolTip": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ApiGateway\\Controllers\\GatewayController.cs",
+              "RelativeToolTip": "ApiGateway\\Controllers\\GatewayController.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAAAEsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T22:15:20.889Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "JwtService.cs",
+              "DocumentMoniker": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ApiGateway\\Services\\JwtService.cs",
+              "RelativeDocumentMoniker": "ApiGateway\\Services\\JwtService.cs",
+              "ToolTip": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ApiGateway\\Services\\JwtService.cs",
+              "RelativeToolTip": "ApiGateway\\Services\\JwtService.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAowDQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T12:24:07.416Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Place.cs",
+              "DocumentMoniker": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ServicePlaces\\Models\\Place.cs",
+              "RelativeDocumentMoniker": "ServicePlaces\\Models\\Place.cs",
+              "ToolTip": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ServicePlaces\\Models\\Place.cs",
+              "RelativeToolTip": "ServicePlaces\\Models\\Place.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T13:52:53.665Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "NotificationConsumerService.cs",
+              "DocumentMoniker": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ServiceNotifications\\Services\\NotificationConsumerService.cs",
+              "RelativeDocumentMoniker": "ServiceNotifications\\Services\\NotificationConsumerService.cs",
+              "ToolTip": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ServiceNotifications\\Services\\NotificationConsumerService.cs",
+              "RelativeToolTip": "ServiceNotifications\\Services\\NotificationConsumerService.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAkwGYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T22:25:29.603Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "ServiceQualite.http",
+              "DocumentMoniker": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ServiceQualite\\ServiceQualite.http",
+              "RelativeDocumentMoniker": "ServiceQualite\\ServiceQualite.http",
+              "ToolTip": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ServiceQualite\\ServiceQualite.http",
+              "RelativeToolTip": "ServiceQualite\\ServiceQualite.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-05-13T18:36:53.085Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ServiceQualite\\Program.cs",
+              "RelativeDocumentMoniker": "ServiceQualite\\Program.cs",
+              "ToolTip": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ServiceQualite\\Program.cs",
+              "RelativeToolTip": "ServiceQualite\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T22:05:50.669Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "NotificationRepository.cs",
+              "DocumentMoniker": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ServiceNotifications\\Services\\NotificationRepository.cs",
+              "RelativeDocumentMoniker": "ServiceNotifications\\Services\\NotificationRepository.cs",
+              "ToolTip": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ServiceNotifications\\Services\\NotificationRepository.cs",
+              "RelativeToolTip": "ServiceNotifications\\Services\\NotificationRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T22:24:32.363Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ServiceQualite\\appsettings.json",
+              "RelativeDocumentMoniker": "ServiceQualite\\appsettings.json",
+              "ToolTip": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ServiceQualite\\appsettings.json",
+              "RelativeToolTip": "ServiceQualite\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-09T22:06:55.222Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "INotificationRepository.cs",
+              "DocumentMoniker": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ServiceNotifications\\Services\\INotificationRepository.cs",
+              "RelativeDocumentMoniker": "ServiceNotifications\\Services\\INotificationRepository.cs",
+              "ToolTip": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ServiceNotifications\\Services\\INotificationRepository.cs",
+              "RelativeToolTip": "ServiceNotifications\\Services\\INotificationRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T22:24:01.738Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "AlerteMessage.cs",
+              "DocumentMoniker": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ServiceNotifications\\Models\\AlerteMessage.cs",
+              "RelativeDocumentMoniker": "ServiceNotifications\\Models\\AlerteMessage.cs",
+              "ToolTip": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ServiceNotifications\\Models\\AlerteMessage.cs",
+              "RelativeToolTip": "ServiceNotifications\\Models\\AlerteMessage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T22:20:56.4Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "ServiceQualite.csproj.Backup.tmp",
+              "DocumentMoniker": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ServiceQualite\\ServiceQualite.csproj.Backup.tmp",
+              "RelativeDocumentMoniker": "ServiceQualite\\ServiceQualite.csproj.Backup.tmp",
+              "ToolTip": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ServiceQualite\\ServiceQualite.csproj.Backup.tmp",
+              "RelativeToolTip": "ServiceQualite\\ServiceQualite.csproj.Backup.tmp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-05-12T22:05:49.534Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "MqttQualiteService.cs",
+              "DocumentMoniker": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ServiceQualite\\Services\\MqttQualiteService.cs",
+              "RelativeDocumentMoniker": "ServiceQualite\\Services\\MqttQualiteService.cs",
+              "ToolTip": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ServiceQualite\\Services\\MqttQualiteService.cs",
+              "RelativeToolTip": "ServiceQualite\\Services\\MqttQualiteService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T22:02:47.826Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "QualiteRepository.cs",
+              "DocumentMoniker": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ServiceQualite\\Services\\QualiteRepository.cs",
+              "RelativeDocumentMoniker": "ServiceQualite\\Services\\QualiteRepository.cs",
+              "ToolTip": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ServiceQualite\\Services\\QualiteRepository.cs",
+              "RelativeToolTip": "ServiceQualite\\Services\\QualiteRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T22:01:23.289Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "CapteurService.cs",
+              "DocumentMoniker": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\CapteurSimule\\Services\\CapteurService.cs",
+              "RelativeDocumentMoniker": "CapteurSimule\\Services\\CapteurService.cs",
+              "ToolTip": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\CapteurSimule\\Services\\CapteurService.cs",
+              "RelativeToolTip": "CapteurSimule\\Services\\CapteurService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAANkAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T16:45:44.717Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "PlaceEtat.cs",
+              "DocumentMoniker": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\CapteurSimule\\Models\\PlaceEtat.cs",
+              "RelativeDocumentMoniker": "CapteurSimule\\Models\\PlaceEtat.cs",
+              "ToolTip": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\CapteurSimule\\Models\\PlaceEtat.cs",
+              "RelativeToolTip": "CapteurSimule\\Models\\PlaceEtat.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T16:45:15.455Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "IQualiteRepository.cs",
+              "DocumentMoniker": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ServiceQualite\\Services\\IQualiteRepository.cs",
+              "RelativeDocumentMoniker": "ServiceQualite\\Services\\IQualiteRepository.cs",
+              "ToolTip": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ServiceQualite\\Services\\IQualiteRepository.cs",
+              "RelativeToolTip": "ServiceQualite\\Services\\IQualiteRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T22:00:42.328Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "QualiteController.cs",
+              "DocumentMoniker": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ServiceQualite\\Controllers\\QualiteController.cs",
+              "RelativeDocumentMoniker": "ServiceQualite\\Controllers\\QualiteController.cs",
+              "ToolTip": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ServiceQualite\\Controllers\\QualiteController.cs",
+              "RelativeToolTip": "ServiceQualite\\Controllers\\QualiteController.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAowA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T22:03:20.179Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "DonneesQualite.cs",
+              "DocumentMoniker": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ServiceQualite\\Models\\DonneesQualite.cs",
+              "RelativeDocumentMoniker": "ServiceQualite\\Models\\DonneesQualite.cs",
+              "ToolTip": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ServiceQualite\\Models\\DonneesQualite.cs",
+              "RelativeToolTip": "ServiceQualite\\Models\\DonneesQualite.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T21:59:42.508Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "PlaceController.cs",
+              "DocumentMoniker": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ServicePlaces\\Controllers\\PlaceController.cs",
+              "RelativeDocumentMoniker": "ServicePlaces\\Controllers\\PlaceController.cs",
+              "ToolTip": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ServicePlaces\\Controllers\\PlaceController.cs",
+              "RelativeToolTip": "ServicePlaces\\Controllers\\PlaceController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE0AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T13:56:34.151Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ApiGateway\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "ApiGateway\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ApiGateway\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "ApiGateway\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAkwDUAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T12:24:33.249Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "JwtAuthenticationMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ApiGateway\\Middleware\\JwtAuthenticationMiddleware.cs",
+              "RelativeDocumentMoniker": "ApiGateway\\Middleware\\JwtAuthenticationMiddleware.cs",
+              "ToolTip": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ApiGateway\\Middleware\\JwtAuthenticationMiddleware.cs",
+              "RelativeToolTip": "ApiGateway\\Middleware\\JwtAuthenticationMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T12:25:17.451Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "RateLimitingMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ApiGateway\\Middleware\\RateLimitingMiddleware.cs",
+              "RelativeDocumentMoniker": "ApiGateway\\Middleware\\RateLimitingMiddleware.cs",
+              "ToolTip": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ApiGateway\\Middleware\\RateLimitingMiddleware.cs",
+              "RelativeToolTip": "ApiGateway\\Middleware\\RateLimitingMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T22:13:51.823Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "AuthenticationMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ApiGateway\\Middleware\\AuthenticationMiddleware.cs",
+              "RelativeDocumentMoniker": "ApiGateway\\Middleware\\AuthenticationMiddleware.cs",
+              "ToolTip": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ApiGateway\\Middleware\\AuthenticationMiddleware.cs",
+              "RelativeToolTip": "ApiGateway\\Middleware\\AuthenticationMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T22:13:26.455Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "StatusController.cs",
+              "DocumentMoniker": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ServiceQualite\\Controllers\\StatusController.cs",
+              "RelativeDocumentMoniker": "ServiceQualite\\Controllers\\StatusController.cs",
+              "ToolTip": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ServiceQualite\\Controllers\\StatusController.cs",
+              "RelativeToolTip": "ServiceQualite\\Controllers\\StatusController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T22:08:45.876Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Safe maryem\\source\\repos\\TP8-ParkingIoT\\Subscriber\\Program.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\Safe maryem\\source\\repos\\TP8-ParkingIoT\\Subscriber\\Program.cs",
+              "ToolTip": "C:\\Users\\Safe maryem\\source\\repos\\TP8-ParkingIoT\\Subscriber\\Program.cs",
+              "RelativeToolTip": "..\\..\\..\\Safe maryem\\source\\repos\\TP8-ParkingIoT\\Subscriber\\Program.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T15:09:10.91Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "SubscriberService.cs",
+              "DocumentMoniker": "C:\\Users\\Safe maryem\\source\\repos\\TP8-ParkingIoT\\Subscriber\\Services\\SubscriberService.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\Safe maryem\\source\\repos\\TP8-ParkingIoT\\Subscriber\\Services\\SubscriberService.cs",
+              "ToolTip": "C:\\Users\\Safe maryem\\source\\repos\\TP8-ParkingIoT\\Subscriber\\Services\\SubscriberService.cs",
+              "RelativeToolTip": "..\\..\\..\\Safe maryem\\source\\repos\\TP8-ParkingIoT\\Subscriber\\Services\\SubscriberService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAgAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T15:21:22.308Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CapteurService.cs",
+              "DocumentMoniker": "C:\\Users\\Safe maryem\\source\\repos\\TP8-ParkingIoT\\CapteurSimule\\Services\\CapteurService.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\Safe maryem\\source\\repos\\TP8-ParkingIoT\\CapteurSimule\\Services\\CapteurService.cs",
+              "ToolTip": "C:\\Users\\Safe maryem\\source\\repos\\TP8-ParkingIoT\\CapteurSimule\\Services\\CapteurService.cs",
+              "RelativeToolTip": "..\\..\\..\\Safe maryem\\source\\repos\\TP8-ParkingIoT\\CapteurSimule\\Services\\CapteurService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABUAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T15:14:59.758Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "PlaceEtat.cs",
+              "DocumentMoniker": "C:\\Users\\Safe maryem\\source\\repos\\TP8-ParkingIoT\\CapteurSimule\\Models\\PlaceEtat.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\Safe maryem\\source\\repos\\TP8-ParkingIoT\\CapteurSimule\\Models\\PlaceEtat.cs",
+              "ToolTip": "C:\\Users\\Safe maryem\\source\\repos\\TP8-ParkingIoT\\CapteurSimule\\Models\\PlaceEtat.cs",
+              "RelativeToolTip": "..\\..\\..\\Safe maryem\\source\\repos\\TP8-ParkingIoT\\CapteurSimule\\Models\\PlaceEtat.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T15:13:01.769Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Safe maryem\\source\\repos\\TP8-ParkingIoT\\CapteurSimule\\Program.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\Safe maryem\\source\\repos\\TP8-ParkingIoT\\CapteurSimule\\Program.cs",
+              "ToolTip": "C:\\Users\\Safe maryem\\source\\repos\\TP8-ParkingIoT\\CapteurSimule\\Program.cs",
+              "RelativeToolTip": "..\\..\\..\\Safe maryem\\source\\repos\\TP8-ParkingIoT\\CapteurSimule\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T15:09:20.763Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "BenchmarkRest(int",
+              "DocumentMoniker": "C:\\Users\\Safe maryem\\source\\repos\\TP8-ParkingIoT\\CapteurSimule\\BenchmarkRest(int",
+              "RelativeDocumentMoniker": "..\\..\\..\\Safe maryem\\source\\repos\\TP8-ParkingIoT\\CapteurSimule\\BenchmarkRest(int",
+              "ToolTip": "C:\\Users\\Safe maryem\\source\\repos\\TP8-ParkingIoT\\CapteurSimule\\BenchmarkRest(int",
+              "RelativeToolTip": "..\\..\\..\\Safe maryem\\source\\repos\\TP8-ParkingIoT\\CapteurSimule\\BenchmarkRest(int",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-04-29T15:09:19.884Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ParkingGrpc\\Program.cs",
+              "RelativeDocumentMoniker": "ParkingGrpc\\Program.cs",
+              "ToolTip": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ParkingGrpc\\Program.cs",
+              "RelativeToolTip": "ParkingGrpc\\Program.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAB4AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T18:35:12.037Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

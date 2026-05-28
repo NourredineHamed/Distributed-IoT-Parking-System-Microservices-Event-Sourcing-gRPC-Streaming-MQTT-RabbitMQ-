@@ -1,0 +1,23 @@
+{
+  "version": 2,
+  "dgSpecHash": "y+8tUyIbbZQ=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\Subscriber\\Subscriber.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\nouri\\.nuget\\packages\\mqttnet\\4.3.3.952\\mqttnet.4.3.3.952.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1603",
+      "level": "Warning",
+      "message": "Subscriber depends on MQTTnet (>= 4.3.3.95) but MQTTnet 4.3.3.95 was not found. MQTTnet 4.3.3.952 was resolved instead.",
+      "projectPath": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\Subscriber\\Subscriber.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\Subscriber\\Subscriber.csproj",
+      "libraryId": "MQTTnet",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    }
+  ]
+}

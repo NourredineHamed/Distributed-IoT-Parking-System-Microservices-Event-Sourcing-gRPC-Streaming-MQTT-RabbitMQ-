@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "/40rLNzO4LY=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\capteursimule\\CapteurSimule.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\nouri\\.nuget\\packages\\mqttnet\\4.3.3.952\\mqttnet.4.3.3.952.nupkg.sha512"
+  ],
+  "logs": []
+}

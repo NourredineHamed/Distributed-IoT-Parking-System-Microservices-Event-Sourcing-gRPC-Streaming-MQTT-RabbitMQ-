@@ -1,0 +1,15 @@
+<Solution>
+  <Project Path="ApiGateway/ApiGateway.csproj" />
+  <Project Path="CapteurSimule/CapteurSimule.csproj" />
+  <Project Path="ClientConsole/ClientConsole.csproj" />
+  <Project Path="ParkingApi/ParkingApi.csproj" />
+  <Project Path="ParkingConsole/ParkingConsole.csproj" />
+  <Project Path="ParkingGrpc/ParkingGrpc.csproj" />
+  <Project Path="ParkingGrpcClient/ParkingGrpcClient.csproj" />
+  <Project Path="ServiceNotifications/ServiceNotifications.csproj" />
+  <Project Path="ServicePlaces/ServicePlaces.csproj" />
+  <Project Path="ServiceQualite/ServiceQualite.csproj" />
+  <Project Path="Subscriber/Subscriber.csproj" />
+ 
+
+</Solution>

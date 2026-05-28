@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "dgSpecHash": "l1fJrDIN8w8=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ParkingGrpcClient\\ParkingGrpcClient.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\nouri\\.nuget\\packages\\google.protobuf\\3.29.3\\google.protobuf.3.29.3.nupkg.sha512",
+    "C:\\Users\\nouri\\.nuget\\packages\\grpc.core.api\\2.67.0\\grpc.core.api.2.67.0.nupkg.sha512",
+    "C:\\Users\\nouri\\.nuget\\packages\\grpc.net.client\\2.67.0\\grpc.net.client.2.67.0.nupkg.sha512",
+    "C:\\Users\\nouri\\.nuget\\packages\\grpc.net.common\\2.67.0\\grpc.net.common.2.67.0.nupkg.sha512",
+    "C:\\Users\\nouri\\.nuget\\packages\\grpc.tools\\2.67.0\\grpc.tools.2.67.0.nupkg.sha512",
+    "C:\\Users\\nouri\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\6.0.0\\microsoft.extensions.logging.abstractions.6.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

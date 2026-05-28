@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "HZyfgNWMxw0=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ServiceNotifications\\ServiceNotifications.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\nouri\\.nuget\\packages\\rabbitmq.client\\7.2.1\\rabbitmq.client.7.2.1.nupkg.sha512"
+  ],
+  "logs": []
+}

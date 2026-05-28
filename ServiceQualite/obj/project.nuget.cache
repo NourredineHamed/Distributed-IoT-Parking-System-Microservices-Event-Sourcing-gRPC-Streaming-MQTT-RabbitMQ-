@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "m50V9XEpWXA=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ServiceQualite\\ServiceQualite.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\nouri\\.nuget\\packages\\mqttnet\\4.3.3.952\\mqttnet.4.3.3.952.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,43 @@
+C:\Users\Safe maryem\source\repos\ParkingIoT\ClientConsole\bin\Debug\net10.0\ClientConsole.exe
+C:\Users\Safe maryem\source\repos\ParkingIoT\ClientConsole\bin\Debug\net10.0\ClientConsole.deps.json
+C:\Users\Safe maryem\source\repos\ParkingIoT\ClientConsole\bin\Debug\net10.0\ClientConsole.runtimeconfig.json
+C:\Users\Safe maryem\source\repos\ParkingIoT\ClientConsole\bin\Debug\net10.0\ClientConsole.dll
+C:\Users\Safe maryem\source\repos\ParkingIoT\ClientConsole\bin\Debug\net10.0\ClientConsole.pdb
+C:\Users\Safe maryem\source\repos\ParkingIoT\ClientConsole\obj\Debug\net10.0\ClientConsole.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Safe maryem\source\repos\ParkingIoT\ClientConsole\obj\Debug\net10.0\ClientConsole.AssemblyInfoInputs.cache
+C:\Users\Safe maryem\source\repos\ParkingIoT\ClientConsole\obj\Debug\net10.0\ClientConsole.AssemblyInfo.cs
+C:\Users\Safe maryem\source\repos\ParkingIoT\ClientConsole\obj\Debug\net10.0\ClientConsole.csproj.CoreCompileInputs.cache
+C:\Users\Safe maryem\source\repos\ParkingIoT\ClientConsole\obj\Debug\net10.0\ClientConsole.sourcelink.json
+C:\Users\Safe maryem\source\repos\ParkingIoT\ClientConsole\obj\Debug\net10.0\ClientConsole.dll
+C:\Users\Safe maryem\source\repos\ParkingIoT\ClientConsole\obj\Debug\net10.0\refint\ClientConsole.dll
+C:\Users\Safe maryem\source\repos\ParkingIoT\ClientConsole\obj\Debug\net10.0\ClientConsole.pdb
+C:\Users\Safe maryem\source\repos\ParkingIoT\ClientConsole\obj\Debug\net10.0\ClientConsole.genruntimeconfig.cache
+C:\Users\Safe maryem\source\repos\ParkingIoT\ClientConsole\obj\Debug\net10.0\ref\ClientConsole.dll
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ClientConsole\bin\Debug\net10.0\ClientConsole.exe
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ClientConsole\bin\Debug\net10.0\ClientConsole.deps.json
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ClientConsole\bin\Debug\net10.0\ClientConsole.runtimeconfig.json
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ClientConsole\bin\Debug\net10.0\ClientConsole.dll
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ClientConsole\bin\Debug\net10.0\ClientConsole.pdb
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ClientConsole\obj\Debug\net10.0\ClientConsole.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ClientConsole\obj\Debug\net10.0\ClientConsole.AssemblyInfoInputs.cache
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ClientConsole\obj\Debug\net10.0\ClientConsole.AssemblyInfo.cs
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ClientConsole\obj\Debug\net10.0\ClientConsole.csproj.CoreCompileInputs.cache
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ClientConsole\obj\Debug\net10.0\ClientConsole.dll
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ClientConsole\obj\Debug\net10.0\refint\ClientConsole.dll
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ClientConsole\obj\Debug\net10.0\ClientConsole.pdb
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ClientConsole\obj\Debug\net10.0\ClientConsole.genruntimeconfig.cache
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ClientConsole\obj\Debug\net10.0\ref\ClientConsole.dll
+C:\Users\nouri\Desktop\parking_iot-main\ClientConsole\bin\Debug\net10.0\ClientConsole.exe
+C:\Users\nouri\Desktop\parking_iot-main\ClientConsole\bin\Debug\net10.0\ClientConsole.deps.json
+C:\Users\nouri\Desktop\parking_iot-main\ClientConsole\bin\Debug\net10.0\ClientConsole.runtimeconfig.json
+C:\Users\nouri\Desktop\parking_iot-main\ClientConsole\bin\Debug\net10.0\ClientConsole.dll
+C:\Users\nouri\Desktop\parking_iot-main\ClientConsole\bin\Debug\net10.0\ClientConsole.pdb
+C:\Users\nouri\Desktop\parking_iot-main\ClientConsole\obj\Debug\net10.0\ClientConsole.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nouri\Desktop\parking_iot-main\ClientConsole\obj\Debug\net10.0\ClientConsole.AssemblyInfoInputs.cache
+C:\Users\nouri\Desktop\parking_iot-main\ClientConsole\obj\Debug\net10.0\ClientConsole.AssemblyInfo.cs
+C:\Users\nouri\Desktop\parking_iot-main\ClientConsole\obj\Debug\net10.0\ClientConsole.csproj.CoreCompileInputs.cache
+C:\Users\nouri\Desktop\parking_iot-main\ClientConsole\obj\Debug\net10.0\ClientConsole.dll
+C:\Users\nouri\Desktop\parking_iot-main\ClientConsole\obj\Debug\net10.0\refint\ClientConsole.dll
+C:\Users\nouri\Desktop\parking_iot-main\ClientConsole\obj\Debug\net10.0\ClientConsole.pdb
+C:\Users\nouri\Desktop\parking_iot-main\ClientConsole\obj\Debug\net10.0\ClientConsole.genruntimeconfig.cache
+C:\Users\nouri\Desktop\parking_iot-main\ClientConsole\obj\Debug\net10.0\ref\ClientConsole.dll

@@ -1,0 +1,75 @@
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingRabbitMQ\ServiceHistorique\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingRabbitMQ\ServiceHistorique\bin\Debug\net8.0\appsettings.json
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingRabbitMQ\ServiceHistorique\bin\Debug\net8.0\ServiceHistorique.staticwebassets.endpoints.json
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingRabbitMQ\ServiceHistorique\bin\Debug\net8.0\ServiceHistorique.exe
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingRabbitMQ\ServiceHistorique\bin\Debug\net8.0\ServiceHistorique.deps.json
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingRabbitMQ\ServiceHistorique\bin\Debug\net8.0\ServiceHistorique.runtimeconfig.json
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingRabbitMQ\ServiceHistorique\bin\Debug\net8.0\ServiceHistorique.dll
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingRabbitMQ\ServiceHistorique\bin\Debug\net8.0\ServiceHistorique.pdb
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingRabbitMQ\ServiceHistorique\bin\Debug\net8.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingRabbitMQ\ServiceHistorique\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingRabbitMQ\ServiceHistorique\bin\Debug\net8.0\RabbitMQ.Client.dll
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingRabbitMQ\ServiceHistorique\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingRabbitMQ\ServiceHistorique\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingRabbitMQ\ServiceHistorique\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingRabbitMQ\ServiceHistorique\obj\Debug\net8.0\ServiceHistorique.csproj.AssemblyReference.cache
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingRabbitMQ\ServiceHistorique\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingRabbitMQ\ServiceHistorique\obj\Debug\net8.0\ServiceHistorique.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingRabbitMQ\ServiceHistorique\obj\Debug\net8.0\ServiceHistorique.AssemblyInfoInputs.cache
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingRabbitMQ\ServiceHistorique\obj\Debug\net8.0\ServiceHistorique.AssemblyInfo.cs
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingRabbitMQ\ServiceHistorique\obj\Debug\net8.0\ServiceHistorique.csproj.CoreCompileInputs.cache
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingRabbitMQ\ServiceHistorique\obj\Debug\net8.0\ServiceHistorique.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingRabbitMQ\ServiceHistorique\obj\Debug\net8.0\ServiceHistorique.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingRabbitMQ\ServiceHistorique\obj\Debug\net8.0\ServiceHistorique.sourcelink.json
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingRabbitMQ\ServiceHistorique\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingRabbitMQ\ServiceHistorique\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingRabbitMQ\ServiceHistorique\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingRabbitMQ\ServiceHistorique\obj\Debug\net8.0\scopedcss\bundle\ServiceHistorique.styles.css
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingRabbitMQ\ServiceHistorique\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingRabbitMQ\ServiceHistorique\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingRabbitMQ\ServiceHistorique\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingRabbitMQ\ServiceHistorique\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingRabbitMQ\ServiceHistorique\obj\Debug\net8.0\swae.build.ex.cache
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingRabbitMQ\ServiceHistorique\obj\Debug\net8.0\ServiceH.3D6DDE75.Up2Date
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingRabbitMQ\ServiceHistorique\obj\Debug\net8.0\ServiceHistorique.dll
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingRabbitMQ\ServiceHistorique\obj\Debug\net8.0\refint\ServiceHistorique.dll
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingRabbitMQ\ServiceHistorique\obj\Debug\net8.0\ServiceHistorique.pdb
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingRabbitMQ\ServiceHistorique\obj\Debug\net8.0\ServiceHistorique.genruntimeconfig.cache
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingRabbitMQ\ServiceHistorique\obj\Debug\net8.0\ref\ServiceHistorique.dll
+C:\Users\nouri\Desktop\parking_iot-main\ParkingRabbitMQ\ServiceHistorique\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\nouri\Desktop\parking_iot-main\ParkingRabbitMQ\ServiceHistorique\bin\Debug\net8.0\appsettings.json
+C:\Users\nouri\Desktop\parking_iot-main\ParkingRabbitMQ\ServiceHistorique\bin\Debug\net8.0\ServiceHistorique.staticwebassets.endpoints.json
+C:\Users\nouri\Desktop\parking_iot-main\ParkingRabbitMQ\ServiceHistorique\bin\Debug\net8.0\ServiceHistorique.exe
+C:\Users\nouri\Desktop\parking_iot-main\ParkingRabbitMQ\ServiceHistorique\bin\Debug\net8.0\ServiceHistorique.deps.json
+C:\Users\nouri\Desktop\parking_iot-main\ParkingRabbitMQ\ServiceHistorique\bin\Debug\net8.0\ServiceHistorique.runtimeconfig.json
+C:\Users\nouri\Desktop\parking_iot-main\ParkingRabbitMQ\ServiceHistorique\bin\Debug\net8.0\ServiceHistorique.dll
+C:\Users\nouri\Desktop\parking_iot-main\ParkingRabbitMQ\ServiceHistorique\bin\Debug\net8.0\ServiceHistorique.pdb
+C:\Users\nouri\Desktop\parking_iot-main\ParkingRabbitMQ\ServiceHistorique\bin\Debug\net8.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\nouri\Desktop\parking_iot-main\ParkingRabbitMQ\ServiceHistorique\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\nouri\Desktop\parking_iot-main\ParkingRabbitMQ\ServiceHistorique\bin\Debug\net8.0\RabbitMQ.Client.dll
+C:\Users\nouri\Desktop\parking_iot-main\ParkingRabbitMQ\ServiceHistorique\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\nouri\Desktop\parking_iot-main\ParkingRabbitMQ\ServiceHistorique\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\nouri\Desktop\parking_iot-main\ParkingRabbitMQ\ServiceHistorique\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\nouri\Desktop\parking_iot-main\ParkingRabbitMQ\ServiceHistorique\obj\Debug\net8.0\ServiceHistorique.csproj.AssemblyReference.cache
+C:\Users\nouri\Desktop\parking_iot-main\ParkingRabbitMQ\ServiceHistorique\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\nouri\Desktop\parking_iot-main\ParkingRabbitMQ\ServiceHistorique\obj\Debug\net8.0\ServiceHistorique.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nouri\Desktop\parking_iot-main\ParkingRabbitMQ\ServiceHistorique\obj\Debug\net8.0\ServiceHistorique.AssemblyInfoInputs.cache
+C:\Users\nouri\Desktop\parking_iot-main\ParkingRabbitMQ\ServiceHistorique\obj\Debug\net8.0\ServiceHistorique.AssemblyInfo.cs
+C:\Users\nouri\Desktop\parking_iot-main\ParkingRabbitMQ\ServiceHistorique\obj\Debug\net8.0\ServiceHistorique.csproj.CoreCompileInputs.cache
+C:\Users\nouri\Desktop\parking_iot-main\ParkingRabbitMQ\ServiceHistorique\obj\Debug\net8.0\ServiceHistorique.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\nouri\Desktop\parking_iot-main\ParkingRabbitMQ\ServiceHistorique\obj\Debug\net8.0\ServiceHistorique.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\nouri\Desktop\parking_iot-main\ParkingRabbitMQ\ServiceHistorique\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\nouri\Desktop\parking_iot-main\ParkingRabbitMQ\ServiceHistorique\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\nouri\Desktop\parking_iot-main\ParkingRabbitMQ\ServiceHistorique\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\nouri\Desktop\parking_iot-main\ParkingRabbitMQ\ServiceHistorique\obj\Debug\net8.0\scopedcss\bundle\ServiceHistorique.styles.css
+C:\Users\nouri\Desktop\parking_iot-main\ParkingRabbitMQ\ServiceHistorique\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\nouri\Desktop\parking_iot-main\ParkingRabbitMQ\ServiceHistorique\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\nouri\Desktop\parking_iot-main\ParkingRabbitMQ\ServiceHistorique\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\nouri\Desktop\parking_iot-main\ParkingRabbitMQ\ServiceHistorique\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\nouri\Desktop\parking_iot-main\ParkingRabbitMQ\ServiceHistorique\obj\Debug\net8.0\swae.build.ex.cache
+C:\Users\nouri\Desktop\parking_iot-main\ParkingRabbitMQ\ServiceHistorique\obj\Debug\net8.0\ServiceH.3D6DDE75.Up2Date
+C:\Users\nouri\Desktop\parking_iot-main\ParkingRabbitMQ\ServiceHistorique\obj\Debug\net8.0\ServiceHistorique.dll
+C:\Users\nouri\Desktop\parking_iot-main\ParkingRabbitMQ\ServiceHistorique\obj\Debug\net8.0\refint\ServiceHistorique.dll
+C:\Users\nouri\Desktop\parking_iot-main\ParkingRabbitMQ\ServiceHistorique\obj\Debug\net8.0\ServiceHistorique.pdb
+C:\Users\nouri\Desktop\parking_iot-main\ParkingRabbitMQ\ServiceHistorique\obj\Debug\net8.0\ServiceHistorique.genruntimeconfig.cache
+C:\Users\nouri\Desktop\parking_iot-main\ParkingRabbitMQ\ServiceHistorique\obj\Debug\net8.0\ref\ServiceHistorique.dll

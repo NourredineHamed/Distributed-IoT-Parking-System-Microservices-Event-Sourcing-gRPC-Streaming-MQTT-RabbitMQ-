@@ -1,0 +1,39 @@
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingRabbitMQ\Producteur\bin\Debug\net8.0\Producteur.exe
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingRabbitMQ\Producteur\bin\Debug\net8.0\Producteur.deps.json
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingRabbitMQ\Producteur\bin\Debug\net8.0\Producteur.runtimeconfig.json
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingRabbitMQ\Producteur\bin\Debug\net8.0\Producteur.dll
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingRabbitMQ\Producteur\bin\Debug\net8.0\Producteur.pdb
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingRabbitMQ\Producteur\bin\Debug\net8.0\RabbitMQ.Client.dll
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingRabbitMQ\Producteur\bin\Debug\net8.0\System.IO.Pipelines.dll
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingRabbitMQ\Producteur\bin\Debug\net8.0\System.Threading.RateLimiting.dll
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingRabbitMQ\Producteur\obj\Debug\net8.0\Producteur.csproj.AssemblyReference.cache
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingRabbitMQ\Producteur\obj\Debug\net8.0\Producteur.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingRabbitMQ\Producteur\obj\Debug\net8.0\Producteur.AssemblyInfoInputs.cache
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingRabbitMQ\Producteur\obj\Debug\net8.0\Producteur.AssemblyInfo.cs
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingRabbitMQ\Producteur\obj\Debug\net8.0\Producteur.csproj.CoreCompileInputs.cache
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingRabbitMQ\Producteur\obj\Debug\net8.0\Producteur.sourcelink.json
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingRabbitMQ\Producteur\obj\Debug\net8.0\Producteur.csproj.Up2Date
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingRabbitMQ\Producteur\obj\Debug\net8.0\Producteur.dll
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingRabbitMQ\Producteur\obj\Debug\net8.0\refint\Producteur.dll
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingRabbitMQ\Producteur\obj\Debug\net8.0\Producteur.pdb
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingRabbitMQ\Producteur\obj\Debug\net8.0\Producteur.genruntimeconfig.cache
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingRabbitMQ\Producteur\obj\Debug\net8.0\ref\Producteur.dll
+C:\Users\nouri\Desktop\parking_iot-main\ParkingRabbitMq\Producteur\bin\Debug\net8.0\Producteur.exe
+C:\Users\nouri\Desktop\parking_iot-main\ParkingRabbitMq\Producteur\bin\Debug\net8.0\Producteur.deps.json
+C:\Users\nouri\Desktop\parking_iot-main\ParkingRabbitMq\Producteur\bin\Debug\net8.0\Producteur.runtimeconfig.json
+C:\Users\nouri\Desktop\parking_iot-main\ParkingRabbitMq\Producteur\bin\Debug\net8.0\Producteur.dll
+C:\Users\nouri\Desktop\parking_iot-main\ParkingRabbitMq\Producteur\bin\Debug\net8.0\Producteur.pdb
+C:\Users\nouri\Desktop\parking_iot-main\ParkingRabbitMq\Producteur\bin\Debug\net8.0\RabbitMQ.Client.dll
+C:\Users\nouri\Desktop\parking_iot-main\ParkingRabbitMq\Producteur\bin\Debug\net8.0\System.IO.Pipelines.dll
+C:\Users\nouri\Desktop\parking_iot-main\ParkingRabbitMq\Producteur\bin\Debug\net8.0\System.Threading.RateLimiting.dll
+C:\Users\nouri\Desktop\parking_iot-main\ParkingRabbitMq\Producteur\obj\Debug\net8.0\Producteur.csproj.AssemblyReference.cache
+C:\Users\nouri\Desktop\parking_iot-main\ParkingRabbitMq\Producteur\obj\Debug\net8.0\Producteur.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nouri\Desktop\parking_iot-main\ParkingRabbitMq\Producteur\obj\Debug\net8.0\Producteur.AssemblyInfoInputs.cache
+C:\Users\nouri\Desktop\parking_iot-main\ParkingRabbitMq\Producteur\obj\Debug\net8.0\Producteur.AssemblyInfo.cs
+C:\Users\nouri\Desktop\parking_iot-main\ParkingRabbitMq\Producteur\obj\Debug\net8.0\Producteur.csproj.CoreCompileInputs.cache
+C:\Users\nouri\Desktop\parking_iot-main\ParkingRabbitMq\Producteur\obj\Debug\net8.0\Producteur.csproj.Up2Date
+C:\Users\nouri\Desktop\parking_iot-main\ParkingRabbitMq\Producteur\obj\Debug\net8.0\Producteur.dll
+C:\Users\nouri\Desktop\parking_iot-main\ParkingRabbitMq\Producteur\obj\Debug\net8.0\refint\Producteur.dll
+C:\Users\nouri\Desktop\parking_iot-main\ParkingRabbitMq\Producteur\obj\Debug\net8.0\Producteur.pdb
+C:\Users\nouri\Desktop\parking_iot-main\ParkingRabbitMq\Producteur\obj\Debug\net8.0\Producteur.genruntimeconfig.cache
+C:\Users\nouri\Desktop\parking_iot-main\ParkingRabbitMq\Producteur\obj\Debug\net8.0\ref\Producteur.dll

@@ -1,0 +1,125 @@
+C:\Users\Safe maryem\source\repos\ParkingIoT\ServiceQualite\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\Safe maryem\source\repos\ParkingIoT\ServiceQualite\bin\Debug\net10.0\appsettings.json
+C:\Users\Safe maryem\source\repos\ParkingIoT\ServiceQualite\bin\Debug\net10.0\ServiceQualite.staticwebassets.endpoints.json
+C:\Users\Safe maryem\source\repos\ParkingIoT\ServiceQualite\bin\Debug\net10.0\ServiceQualite.exe
+C:\Users\Safe maryem\source\repos\ParkingIoT\ServiceQualite\bin\Debug\net10.0\ServiceQualite.deps.json
+C:\Users\Safe maryem\source\repos\ParkingIoT\ServiceQualite\bin\Debug\net10.0\ServiceQualite.runtimeconfig.json
+C:\Users\Safe maryem\source\repos\ParkingIoT\ServiceQualite\bin\Debug\net10.0\ServiceQualite.dll
+C:\Users\Safe maryem\source\repos\ParkingIoT\ServiceQualite\bin\Debug\net10.0\ServiceQualite.pdb
+C:\Users\Safe maryem\source\repos\ParkingIoT\ServiceQualite\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\Safe maryem\source\repos\ParkingIoT\ServiceQualite\obj\Debug\net10.0\ServiceQualite.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Safe maryem\source\repos\ParkingIoT\ServiceQualite\obj\Debug\net10.0\ServiceQualite.AssemblyInfoInputs.cache
+C:\Users\Safe maryem\source\repos\ParkingIoT\ServiceQualite\obj\Debug\net10.0\ServiceQualite.AssemblyInfo.cs
+C:\Users\Safe maryem\source\repos\ParkingIoT\ServiceQualite\obj\Debug\net10.0\ServiceQualite.csproj.CoreCompileInputs.cache
+C:\Users\Safe maryem\source\repos\ParkingIoT\ServiceQualite\obj\Debug\net10.0\ServiceQualite.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Safe maryem\source\repos\ParkingIoT\ServiceQualite\obj\Debug\net10.0\ServiceQualite.sourcelink.json
+C:\Users\Safe maryem\source\repos\ParkingIoT\ServiceQualite\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\Safe maryem\source\repos\ParkingIoT\ServiceQualite\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\Safe maryem\source\repos\ParkingIoT\ServiceQualite\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\Safe maryem\source\repos\ParkingIoT\ServiceQualite\obj\Debug\net10.0\scopedcss\bundle\ServiceQualite.styles.css
+C:\Users\Safe maryem\source\repos\ParkingIoT\ServiceQualite\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\Safe maryem\source\repos\ParkingIoT\ServiceQualite\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\Safe maryem\source\repos\ParkingIoT\ServiceQualite\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\Safe maryem\source\repos\ParkingIoT\ServiceQualite\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\Safe maryem\source\repos\ParkingIoT\ServiceQualite\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\Safe maryem\source\repos\ParkingIoT\ServiceQualite\obj\Debug\net10.0\ServiceQualite.dll
+C:\Users\Safe maryem\source\repos\ParkingIoT\ServiceQualite\obj\Debug\net10.0\refint\ServiceQualite.dll
+C:\Users\Safe maryem\source\repos\ParkingIoT\ServiceQualite\obj\Debug\net10.0\ServiceQualite.pdb
+C:\Users\Safe maryem\source\repos\ParkingIoT\ServiceQualite\obj\Debug\net10.0\ServiceQualite.genruntimeconfig.cache
+C:\Users\Safe maryem\source\repos\ParkingIoT\ServiceQualite\obj\Debug\net10.0\ref\ServiceQualite.dll
+C:\Users\Safe maryem\source\repos\ParkingIoT\ServiceQualite\bin\Debug\net10.0\MQTTnet.dll
+C:\Users\Safe maryem\source\repos\ParkingIoT\ServiceQualite\obj\Debug\net10.0\ServiceQualite.csproj.AssemblyReference.cache
+C:\Users\Safe maryem\source\repos\ParkingIoT\ServiceQualite\obj\Debug\net10.0\ServiceQ.31FE03B1.Up2Date
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ServiceQualite\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ServiceQualite\bin\Debug\net10.0\appsettings.json
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ServiceQualite\bin\Debug\net10.0\ServiceQualite.staticwebassets.endpoints.json
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ServiceQualite\bin\Debug\net10.0\ServiceQualite.exe
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ServiceQualite\bin\Debug\net10.0\ServiceQualite.deps.json
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ServiceQualite\bin\Debug\net10.0\ServiceQualite.runtimeconfig.json
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ServiceQualite\bin\Debug\net10.0\ServiceQualite.dll
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ServiceQualite\bin\Debug\net10.0\ServiceQualite.pdb
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ServiceQualite\bin\Debug\net10.0\MQTTnet.dll
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ServiceQualite\obj\Debug\net10.0\ServiceQualite.csproj.AssemblyReference.cache
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ServiceQualite\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ServiceQualite\obj\Debug\net10.0\ServiceQualite.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ServiceQualite\obj\Debug\net10.0\ServiceQualite.AssemblyInfoInputs.cache
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ServiceQualite\obj\Debug\net10.0\ServiceQualite.AssemblyInfo.cs
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ServiceQualite\obj\Debug\net10.0\ServiceQualite.csproj.CoreCompileInputs.cache
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ServiceQualite\obj\Debug\net10.0\ServiceQualite.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ServiceQualite\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ServiceQualite\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ServiceQualite\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ServiceQualite\obj\Debug\net10.0\scopedcss\bundle\ServiceQualite.styles.css
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ServiceQualite\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ServiceQualite\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ServiceQualite\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ServiceQualite\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ServiceQualite\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ServiceQualite\obj\Debug\net10.0\ServiceQ.31FE03B1.Up2Date
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ServiceQualite\obj\Debug\net10.0\ServiceQualite.dll
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ServiceQualite\obj\Debug\net10.0\refint\ServiceQualite.dll
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ServiceQualite\obj\Debug\net10.0\ServiceQualite.pdb
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ServiceQualite\obj\Debug\net10.0\ServiceQualite.genruntimeconfig.cache
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ServiceQualite\obj\Debug\net10.0\ref\ServiceQualite.dll
+C:\Users\amine\OneDrive\Documents\ParkingIoT\ServiceQualite\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\amine\OneDrive\Documents\ParkingIoT\ServiceQualite\bin\Debug\net10.0\appsettings.json
+C:\Users\amine\OneDrive\Documents\ParkingIoT\ServiceQualite\bin\Debug\net10.0\ServiceQualite.staticwebassets.endpoints.json
+C:\Users\amine\OneDrive\Documents\ParkingIoT\ServiceQualite\bin\Debug\net10.0\ServiceQualite.exe
+C:\Users\amine\OneDrive\Documents\ParkingIoT\ServiceQualite\bin\Debug\net10.0\ServiceQualite.deps.json
+C:\Users\amine\OneDrive\Documents\ParkingIoT\ServiceQualite\bin\Debug\net10.0\ServiceQualite.runtimeconfig.json
+C:\Users\amine\OneDrive\Documents\ParkingIoT\ServiceQualite\bin\Debug\net10.0\ServiceQualite.dll
+C:\Users\amine\OneDrive\Documents\ParkingIoT\ServiceQualite\bin\Debug\net10.0\ServiceQualite.pdb
+C:\Users\amine\OneDrive\Documents\ParkingIoT\ServiceQualite\bin\Debug\net10.0\MQTTnet.dll
+C:\Users\amine\OneDrive\Documents\ParkingIoT\ServiceQualite\obj\Debug\net10.0\ServiceQualite.csproj.AssemblyReference.cache
+C:\Users\amine\OneDrive\Documents\ParkingIoT\ServiceQualite\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\amine\OneDrive\Documents\ParkingIoT\ServiceQualite\obj\Debug\net10.0\ServiceQualite.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\amine\OneDrive\Documents\ParkingIoT\ServiceQualite\obj\Debug\net10.0\ServiceQualite.AssemblyInfoInputs.cache
+C:\Users\amine\OneDrive\Documents\ParkingIoT\ServiceQualite\obj\Debug\net10.0\ServiceQualite.AssemblyInfo.cs
+C:\Users\amine\OneDrive\Documents\ParkingIoT\ServiceQualite\obj\Debug\net10.0\ServiceQualite.csproj.CoreCompileInputs.cache
+C:\Users\amine\OneDrive\Documents\ParkingIoT\ServiceQualite\obj\Debug\net10.0\ServiceQualite.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\amine\OneDrive\Documents\ParkingIoT\ServiceQualite\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\amine\OneDrive\Documents\ParkingIoT\ServiceQualite\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\amine\OneDrive\Documents\ParkingIoT\ServiceQualite\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\amine\OneDrive\Documents\ParkingIoT\ServiceQualite\obj\Debug\net10.0\scopedcss\bundle\ServiceQualite.styles.css
+C:\Users\amine\OneDrive\Documents\ParkingIoT\ServiceQualite\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\amine\OneDrive\Documents\ParkingIoT\ServiceQualite\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\amine\OneDrive\Documents\ParkingIoT\ServiceQualite\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\amine\OneDrive\Documents\ParkingIoT\ServiceQualite\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\amine\OneDrive\Documents\ParkingIoT\ServiceQualite\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\amine\OneDrive\Documents\ParkingIoT\ServiceQualite\obj\Debug\net10.0\ServiceQ.31FE03B1.Up2Date
+C:\Users\amine\OneDrive\Documents\ParkingIoT\ServiceQualite\obj\Debug\net10.0\ServiceQualite.dll
+C:\Users\amine\OneDrive\Documents\ParkingIoT\ServiceQualite\obj\Debug\net10.0\refint\ServiceQualite.dll
+C:\Users\amine\OneDrive\Documents\ParkingIoT\ServiceQualite\obj\Debug\net10.0\ServiceQualite.pdb
+C:\Users\amine\OneDrive\Documents\ParkingIoT\ServiceQualite\obj\Debug\net10.0\ServiceQualite.genruntimeconfig.cache
+C:\Users\amine\OneDrive\Documents\ParkingIoT\ServiceQualite\obj\Debug\net10.0\ref\ServiceQualite.dll
+C:\Users\nouri\Desktop\parking_iot-main\ServiceQualite\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\nouri\Desktop\parking_iot-main\ServiceQualite\bin\Debug\net10.0\appsettings.json
+C:\Users\nouri\Desktop\parking_iot-main\ServiceQualite\bin\Debug\net10.0\ServiceQualite.staticwebassets.endpoints.json
+C:\Users\nouri\Desktop\parking_iot-main\ServiceQualite\bin\Debug\net10.0\ServiceQualite.exe
+C:\Users\nouri\Desktop\parking_iot-main\ServiceQualite\bin\Debug\net10.0\ServiceQualite.deps.json
+C:\Users\nouri\Desktop\parking_iot-main\ServiceQualite\bin\Debug\net10.0\ServiceQualite.runtimeconfig.json
+C:\Users\nouri\Desktop\parking_iot-main\ServiceQualite\bin\Debug\net10.0\ServiceQualite.dll
+C:\Users\nouri\Desktop\parking_iot-main\ServiceQualite\bin\Debug\net10.0\ServiceQualite.pdb
+C:\Users\nouri\Desktop\parking_iot-main\ServiceQualite\bin\Debug\net10.0\MQTTnet.dll
+C:\Users\nouri\Desktop\parking_iot-main\ServiceQualite\obj\Debug\net10.0\ServiceQualite.csproj.AssemblyReference.cache
+C:\Users\nouri\Desktop\parking_iot-main\ServiceQualite\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\nouri\Desktop\parking_iot-main\ServiceQualite\obj\Debug\net10.0\ServiceQualite.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nouri\Desktop\parking_iot-main\ServiceQualite\obj\Debug\net10.0\ServiceQualite.AssemblyInfoInputs.cache
+C:\Users\nouri\Desktop\parking_iot-main\ServiceQualite\obj\Debug\net10.0\ServiceQualite.AssemblyInfo.cs
+C:\Users\nouri\Desktop\parking_iot-main\ServiceQualite\obj\Debug\net10.0\ServiceQualite.csproj.CoreCompileInputs.cache
+C:\Users\nouri\Desktop\parking_iot-main\ServiceQualite\obj\Debug\net10.0\ServiceQualite.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\nouri\Desktop\parking_iot-main\ServiceQualite\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\nouri\Desktop\parking_iot-main\ServiceQualite\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\nouri\Desktop\parking_iot-main\ServiceQualite\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\nouri\Desktop\parking_iot-main\ServiceQualite\obj\Debug\net10.0\scopedcss\bundle\ServiceQualite.styles.css
+C:\Users\nouri\Desktop\parking_iot-main\ServiceQualite\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\nouri\Desktop\parking_iot-main\ServiceQualite\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\nouri\Desktop\parking_iot-main\ServiceQualite\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\nouri\Desktop\parking_iot-main\ServiceQualite\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\nouri\Desktop\parking_iot-main\ServiceQualite\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\nouri\Desktop\parking_iot-main\ServiceQualite\obj\Debug\net10.0\ServiceQ.31FE03B1.Up2Date
+C:\Users\nouri\Desktop\parking_iot-main\ServiceQualite\obj\Debug\net10.0\ServiceQualite.dll
+C:\Users\nouri\Desktop\parking_iot-main\ServiceQualite\obj\Debug\net10.0\refint\ServiceQualite.dll
+C:\Users\nouri\Desktop\parking_iot-main\ServiceQualite\obj\Debug\net10.0\ServiceQualite.pdb
+C:\Users\nouri\Desktop\parking_iot-main\ServiceQualite\obj\Debug\net10.0\ServiceQualite.genruntimeconfig.cache
+C:\Users\nouri\Desktop\parking_iot-main\ServiceQualite\obj\Debug\net10.0\ref\ServiceQualite.dll

@@ -1,0 +1,107 @@
+﻿syntax = "proto3";
+option csharp_namespace = "ParkingGrpc.Protos";
+package place;
+
+message Empty {}
+
+message PlaceMessage {
+    int32 id = 1;
+    int32 numero = 2;
+    int32 etage = 3;
+    bool est_occupee = 4;
+    string date_derniere_mise_a_jour = 5;
+    string description = 6;
+}
+
+// NOUVEAU — mise à jour temps réel
+message PlaceUpdate {
+    PlaceMessage place = 1;
+    string event_type = 2;
+    string timestamp = 3;
+}
+
+message PlaceList {
+    repeated PlaceMessage places = 1;
+}
+
+message PlaceRequest {
+    int32 id = 1;
+}
+
+message PlaceResponse {
+    PlaceMessage place = 1;
+    bool success = 2;
+    string message = 3;
+}
+
+message UpdatePlaceRequest {
+    int32 id = 1;
+    bool est_occupee = 2;
+}
+
+message UpdatePlaceResponse {
+    PlaceMessage place = 1;
+    bool success = 2;
+    string message = 3;
+}
+
+message EtageRequest {
+    int32 etage = 1;
+}
+
+message PlaceStats {
+    int32 total_places = 1;
+    int32 places_libres = 2;
+    int32 places_occupees = 3;
+    double taux_occupation = 4;
+}
+
+// NOUVEAU — client streaming
+message SensorData {
+    int32 sensor_id = 1;
+    int32 place_id = 2;
+    double value = 3;
+    string timestamp = 4;
+}
+
+message UploadSummary {
+    int32 total_messages = 1;
+    int32 places_updated = 2;
+    string start_time = 3;
+    string end_time = 4;
+    bool success = 5;
+    string message = 6;
+}
+
+// NOUVEAU — bidirectionnel
+message ControlMessage {
+    string command = 1;
+    int32 place_id = 2;
+    string data = 3;
+    string timestamp = 4;
+}
+
+message ControlResponse {
+    string status = 1;
+    string message = 2;
+    PlaceMessage place = 3;
+    string timestamp = 4;
+}
+
+service PlaceService {
+    // Unary (TP 5)
+    rpc GetAllPlaces     (Empty)              returns (PlaceList);
+    rpc GetPlace         (PlaceRequest)       returns (PlaceResponse);
+    rpc UpdatePlace      (UpdatePlaceRequest) returns (UpdatePlaceResponse);
+    rpc GetPlacesByEtage (EtageRequest)       returns (PlaceList);
+    rpc GetStats         (Empty)              returns (PlaceStats);
+
+    // NOUVEAU : Server streaming
+    rpc WatchPlaces (Empty) returns (stream PlaceUpdate);
+
+    // NOUVEAU : Client streaming
+    rpc UploadSensorData (stream SensorData) returns (UploadSummary);
+
+    // NOUVEAU : Bidirectionnel
+    rpc ControlPlaces (stream ControlMessage) returns (stream ControlResponse);
+}

@@ -1,0 +1,23 @@
+{
+  "version": 2,
+  "dgSpecHash": "qdkfT9BfaZc=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ClientConsole\\ClientConsole.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\nouri\\.nuget\\packages\\system.net.http.json\\10.0.8\\system.net.http.json.10.0.8.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1510",
+      "level": "Warning",
+      "message": "PackageReference System.Net.Http.Json will not be pruned. Consider removing this package from your dependencies, as it is likely unnecessary.",
+      "projectPath": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ClientConsole\\ClientConsole.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\nouri\\Desktop\\parking_iot-main\\ClientConsole\\ClientConsole.csproj",
+      "libraryId": "System.Net.Http.Json",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    }
+  ]
+}

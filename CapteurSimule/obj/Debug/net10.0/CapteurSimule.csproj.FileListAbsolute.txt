@@ -1,0 +1,69 @@
+C:\Users\Safe maryem\source\repos\ParkingIoT\CapteurSimule\bin\Debug\net10.0\CapteurSimule.exe
+C:\Users\Safe maryem\source\repos\ParkingIoT\CapteurSimule\bin\Debug\net10.0\CapteurSimule.deps.json
+C:\Users\Safe maryem\source\repos\ParkingIoT\CapteurSimule\bin\Debug\net10.0\CapteurSimule.runtimeconfig.json
+C:\Users\Safe maryem\source\repos\ParkingIoT\CapteurSimule\bin\Debug\net10.0\CapteurSimule.dll
+C:\Users\Safe maryem\source\repos\ParkingIoT\CapteurSimule\bin\Debug\net10.0\CapteurSimule.pdb
+C:\Users\Safe maryem\source\repos\ParkingIoT\CapteurSimule\bin\Debug\net10.0\MQTTnet.dll
+C:\Users\Safe maryem\source\repos\ParkingIoT\CapteurSimule\obj\Debug\net10.0\CapteurSimule.csproj.AssemblyReference.cache
+C:\Users\Safe maryem\source\repos\ParkingIoT\CapteurSimule\obj\Debug\net10.0\CapteurSimule.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Safe maryem\source\repos\ParkingIoT\CapteurSimule\obj\Debug\net10.0\CapteurSimule.AssemblyInfoInputs.cache
+C:\Users\Safe maryem\source\repos\ParkingIoT\CapteurSimule\obj\Debug\net10.0\CapteurSimule.AssemblyInfo.cs
+C:\Users\Safe maryem\source\repos\ParkingIoT\CapteurSimule\obj\Debug\net10.0\CapteurSimule.csproj.CoreCompileInputs.cache
+C:\Users\Safe maryem\source\repos\ParkingIoT\CapteurSimule\obj\Debug\net10.0\CapteurSimule.sourcelink.json
+C:\Users\Safe maryem\source\repos\ParkingIoT\CapteurSimule\obj\Debug\net10.0\CapteurS.07ECE31D.Up2Date
+C:\Users\Safe maryem\source\repos\ParkingIoT\CapteurSimule\obj\Debug\net10.0\CapteurSimule.dll
+C:\Users\Safe maryem\source\repos\ParkingIoT\CapteurSimule\obj\Debug\net10.0\refint\CapteurSimule.dll
+C:\Users\Safe maryem\source\repos\ParkingIoT\CapteurSimule\obj\Debug\net10.0\CapteurSimule.pdb
+C:\Users\Safe maryem\source\repos\ParkingIoT\CapteurSimule\obj\Debug\net10.0\CapteurSimule.genruntimeconfig.cache
+C:\Users\Safe maryem\source\repos\ParkingIoT\CapteurSimule\obj\Debug\net10.0\ref\CapteurSimule.dll
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\CapteurSimule\bin\Debug\net10.0\CapteurSimule.exe
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\CapteurSimule\bin\Debug\net10.0\CapteurSimule.deps.json
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\CapteurSimule\bin\Debug\net10.0\CapteurSimule.runtimeconfig.json
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\CapteurSimule\bin\Debug\net10.0\CapteurSimule.dll
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\CapteurSimule\bin\Debug\net10.0\CapteurSimule.pdb
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\CapteurSimule\bin\Debug\net10.0\MQTTnet.dll
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\CapteurSimule\obj\Debug\net10.0\CapteurSimule.csproj.AssemblyReference.cache
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\CapteurSimule\obj\Debug\net10.0\CapteurSimule.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\CapteurSimule\obj\Debug\net10.0\CapteurSimule.AssemblyInfoInputs.cache
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\CapteurSimule\obj\Debug\net10.0\CapteurSimule.AssemblyInfo.cs
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\CapteurSimule\obj\Debug\net10.0\CapteurSimule.csproj.CoreCompileInputs.cache
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\CapteurSimule\obj\Debug\net10.0\CapteurS.07ECE31D.Up2Date
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\CapteurSimule\obj\Debug\net10.0\CapteurSimule.dll
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\CapteurSimule\obj\Debug\net10.0\refint\CapteurSimule.dll
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\CapteurSimule\obj\Debug\net10.0\CapteurSimule.pdb
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\CapteurSimule\obj\Debug\net10.0\CapteurSimule.genruntimeconfig.cache
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\CapteurSimule\obj\Debug\net10.0\ref\CapteurSimule.dll
+C:\Users\amine\OneDrive\Documents\ParkingIoT\CapteurSimule\bin\Debug\net10.0\CapteurSimule.exe
+C:\Users\amine\OneDrive\Documents\ParkingIoT\CapteurSimule\bin\Debug\net10.0\CapteurSimule.deps.json
+C:\Users\amine\OneDrive\Documents\ParkingIoT\CapteurSimule\bin\Debug\net10.0\CapteurSimule.runtimeconfig.json
+C:\Users\amine\OneDrive\Documents\ParkingIoT\CapteurSimule\bin\Debug\net10.0\CapteurSimule.dll
+C:\Users\amine\OneDrive\Documents\ParkingIoT\CapteurSimule\bin\Debug\net10.0\CapteurSimule.pdb
+C:\Users\amine\OneDrive\Documents\ParkingIoT\CapteurSimule\bin\Debug\net10.0\MQTTnet.dll
+C:\Users\amine\OneDrive\Documents\ParkingIoT\CapteurSimule\obj\Debug\net10.0\CapteurSimule.csproj.AssemblyReference.cache
+C:\Users\amine\OneDrive\Documents\ParkingIoT\CapteurSimule\obj\Debug\net10.0\CapteurSimule.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\amine\OneDrive\Documents\ParkingIoT\CapteurSimule\obj\Debug\net10.0\CapteurSimule.AssemblyInfoInputs.cache
+C:\Users\amine\OneDrive\Documents\ParkingIoT\CapteurSimule\obj\Debug\net10.0\CapteurSimule.AssemblyInfo.cs
+C:\Users\amine\OneDrive\Documents\ParkingIoT\CapteurSimule\obj\Debug\net10.0\CapteurSimule.csproj.CoreCompileInputs.cache
+C:\Users\amine\OneDrive\Documents\ParkingIoT\CapteurSimule\obj\Debug\net10.0\CapteurS.07ECE31D.Up2Date
+C:\Users\amine\OneDrive\Documents\ParkingIoT\CapteurSimule\obj\Debug\net10.0\CapteurSimule.dll
+C:\Users\amine\OneDrive\Documents\ParkingIoT\CapteurSimule\obj\Debug\net10.0\refint\CapteurSimule.dll
+C:\Users\amine\OneDrive\Documents\ParkingIoT\CapteurSimule\obj\Debug\net10.0\CapteurSimule.pdb
+C:\Users\amine\OneDrive\Documents\ParkingIoT\CapteurSimule\obj\Debug\net10.0\CapteurSimule.genruntimeconfig.cache
+C:\Users\amine\OneDrive\Documents\ParkingIoT\CapteurSimule\obj\Debug\net10.0\ref\CapteurSimule.dll
+C:\Users\nouri\Desktop\parking_iot-main\CapteurSimule\bin\Debug\net10.0\CapteurSimule.exe
+C:\Users\nouri\Desktop\parking_iot-main\CapteurSimule\bin\Debug\net10.0\CapteurSimule.deps.json
+C:\Users\nouri\Desktop\parking_iot-main\CapteurSimule\bin\Debug\net10.0\CapteurSimule.runtimeconfig.json
+C:\Users\nouri\Desktop\parking_iot-main\CapteurSimule\bin\Debug\net10.0\CapteurSimule.dll
+C:\Users\nouri\Desktop\parking_iot-main\CapteurSimule\bin\Debug\net10.0\CapteurSimule.pdb
+C:\Users\nouri\Desktop\parking_iot-main\CapteurSimule\bin\Debug\net10.0\MQTTnet.dll
+C:\Users\nouri\Desktop\parking_iot-main\CapteurSimule\obj\Debug\net10.0\CapteurSimule.csproj.AssemblyReference.cache
+C:\Users\nouri\Desktop\parking_iot-main\CapteurSimule\obj\Debug\net10.0\CapteurSimule.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nouri\Desktop\parking_iot-main\CapteurSimule\obj\Debug\net10.0\CapteurSimule.AssemblyInfoInputs.cache
+C:\Users\nouri\Desktop\parking_iot-main\CapteurSimule\obj\Debug\net10.0\CapteurSimule.AssemblyInfo.cs
+C:\Users\nouri\Desktop\parking_iot-main\CapteurSimule\obj\Debug\net10.0\CapteurSimule.csproj.CoreCompileInputs.cache
+C:\Users\nouri\Desktop\parking_iot-main\CapteurSimule\obj\Debug\net10.0\CapteurS.07ECE31D.Up2Date
+C:\Users\nouri\Desktop\parking_iot-main\CapteurSimule\obj\Debug\net10.0\CapteurSimule.dll
+C:\Users\nouri\Desktop\parking_iot-main\CapteurSimule\obj\Debug\net10.0\refint\CapteurSimule.dll
+C:\Users\nouri\Desktop\parking_iot-main\CapteurSimule\obj\Debug\net10.0\CapteurSimule.pdb
+C:\Users\nouri\Desktop\parking_iot-main\CapteurSimule\obj\Debug\net10.0\CapteurSimule.genruntimeconfig.cache
+C:\Users\nouri\Desktop\parking_iot-main\CapteurSimule\obj\Debug\net10.0\ref\CapteurSimule.dll

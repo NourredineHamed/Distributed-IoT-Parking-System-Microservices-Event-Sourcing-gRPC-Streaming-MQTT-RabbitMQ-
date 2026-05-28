@@ -1,0 +1,153 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Safe maryem\\source\\repos\\ParkingIoT\\ParkingRabbitMQ\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AAA3D6AF-5520-7125-9B94-0488E92493A6}|Consommateur\\Consommateur.csproj|c:\\users\\safe maryem\\source\\repos\\parkingiot\\parkingrabbitmq\\consommateur\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAA3D6AF-5520-7125-9B94-0488E92493A6}|Consommateur\\Consommateur.csproj|solutionrelative:consommateur\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67556758-FC26-280F-3FC6-482E9F5434BE}|Producteur\\Producteur.csproj|c:\\users\\safe maryem\\source\\repos\\parkingiot\\parkingrabbitmq\\producteur\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67556758-FC26-280F-3FC6-482E9F5434BE}|Producteur\\Producteur.csproj|solutionrelative:producteur\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAA3D6AF-5520-7125-9B94-0488E92493A6}|Consommateur\\Consommateur.csproj|c:\\users\\safe maryem\\source\\repos\\parkingiot\\parkingrabbitmq\\consommateur\\consommateurnotifications.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAA3D6AF-5520-7125-9B94-0488E92493A6}|Consommateur\\Consommateur.csproj|solutionrelative:consommateur\\consommateurnotifications.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAA3D6AF-5520-7125-9B94-0488E92493A6}|Consommateur\\Consommateur.csproj|c:\\users\\safe maryem\\source\\repos\\parkingiot\\parkingrabbitmq\\consommateur\\consommateurhistorique.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAA3D6AF-5520-7125-9B94-0488E92493A6}|Consommateur\\Consommateur.csproj|solutionrelative:consommateur\\consommateurhistorique.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67556758-FC26-280F-3FC6-482E9F5434BE}|Producteur\\Producteur.csproj|c:\\users\\safe maryem\\source\\repos\\parkingiot\\parkingrabbitmq\\producteur\\producteurfanout.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67556758-FC26-280F-3FC6-482E9F5434BE}|Producteur\\Producteur.csproj|solutionrelative:producteur\\producteurfanout.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAA3D6AF-5520-7125-9B94-0488E92493A6}|Consommateur\\Consommateur.csproj|c:\\users\\safe maryem\\source\\repos\\parkingiot\\parkingrabbitmq\\consommateur\\evenementparking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAA3D6AF-5520-7125-9B94-0488E92493A6}|Consommateur\\Consommateur.csproj|solutionrelative:consommateur\\evenementparking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67556758-FC26-280F-3FC6-482E9F5434BE}|Producteur\\Producteur.csproj|c:\\users\\safe maryem\\source\\repos\\parkingiot\\parkingrabbitmq\\producteur\\evenementparking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67556758-FC26-280F-3FC6-482E9F5434BE}|Producteur\\Producteur.csproj|solutionrelative:producteur\\evenementparking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:3:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:4:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ConsommateurNotifications.cs",
+              "DocumentMoniker": "C:\\Users\\Safe maryem\\source\\repos\\ParkingIoT\\ParkingRabbitMQ\\Consommateur\\ConsommateurNotifications.cs",
+              "RelativeDocumentMoniker": "Consommateur\\ConsommateurNotifications.cs",
+              "ToolTip": "C:\\Users\\Safe maryem\\source\\repos\\ParkingIoT\\ParkingRabbitMQ\\Consommateur\\ConsommateurNotifications.cs",
+              "RelativeToolTip": "Consommateur\\ConsommateurNotifications.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvycAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T21:38:31.917Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ConsommateurHistorique.cs",
+              "DocumentMoniker": "C:\\Users\\Safe maryem\\source\\repos\\ParkingIoT\\ParkingRabbitMQ\\Consommateur\\ConsommateurHistorique.cs",
+              "RelativeDocumentMoniker": "Consommateur\\ConsommateurHistorique.cs",
+              "ToolTip": "C:\\Users\\Safe maryem\\source\\repos\\ParkingIoT\\ParkingRabbitMQ\\Consommateur\\ConsommateurHistorique.cs",
+              "RelativeToolTip": "Consommateur\\ConsommateurHistorique.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T21:38:06.246Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProducteurFanout.cs",
+              "DocumentMoniker": "C:\\Users\\Safe maryem\\source\\repos\\ParkingIoT\\ParkingRabbitMQ\\Producteur\\ProducteurFanout.cs",
+              "RelativeDocumentMoniker": "Producteur\\ProducteurFanout.cs",
+              "ToolTip": "C:\\Users\\Safe maryem\\source\\repos\\ParkingIoT\\ParkingRabbitMQ\\Producteur\\ProducteurFanout.cs",
+              "RelativeToolTip": "Producteur\\ProducteurFanout.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T21:37:30.969Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Safe maryem\\source\\repos\\ParkingIoT\\ParkingRabbitMQ\\Consommateur\\Program.cs",
+              "RelativeDocumentMoniker": "Consommateur\\Program.cs",
+              "ToolTip": "C:\\Users\\Safe maryem\\source\\repos\\ParkingIoT\\ParkingRabbitMQ\\Consommateur\\Program.cs",
+              "RelativeToolTip": "Consommateur\\Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAADwAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T21:25:52.113Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Safe maryem\\source\\repos\\ParkingIoT\\ParkingRabbitMQ\\Producteur\\Program.cs",
+              "RelativeDocumentMoniker": "Producteur\\Program.cs",
+              "ToolTip": "C:\\Users\\Safe maryem\\source\\repos\\ParkingIoT\\ParkingRabbitMQ\\Producteur\\Program.cs",
+              "RelativeToolTip": "Producteur\\Program.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAADwv2oAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T21:25:40.523Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EvenementParking.cs",
+              "DocumentMoniker": "C:\\Users\\Safe maryem\\source\\repos\\ParkingIoT\\ParkingRabbitMQ\\Producteur\\EvenementParking.cs",
+              "RelativeDocumentMoniker": "Producteur\\EvenementParking.cs",
+              "ToolTip": "C:\\Users\\Safe maryem\\source\\repos\\ParkingIoT\\ParkingRabbitMQ\\Producteur\\EvenementParking.cs",
+              "RelativeToolTip": "Producteur\\EvenementParking.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T21:25:22.411Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EvenementParking.cs",
+              "DocumentMoniker": "C:\\Users\\Safe maryem\\source\\repos\\ParkingIoT\\ParkingRabbitMQ\\Consommateur\\EvenementParking.cs",
+              "RelativeDocumentMoniker": "Consommateur\\EvenementParking.cs",
+              "ToolTip": "C:\\Users\\Safe maryem\\source\\repos\\ParkingIoT\\ParkingRabbitMQ\\Consommateur\\EvenementParking.cs",
+              "RelativeToolTip": "Consommateur\\EvenementParking.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T21:24:56.652Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

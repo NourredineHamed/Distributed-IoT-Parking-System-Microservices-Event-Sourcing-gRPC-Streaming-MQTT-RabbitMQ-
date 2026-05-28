@@ -1,0 +1,128 @@
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingGrpc\obj\Debug\net10.0\ParkingGrpc.csproj.AssemblyReference.cache
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingGrpc\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingGrpc\obj\Debug\net10.0\ParkingGrpc.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingGrpc\obj\Debug\net10.0\ParkingGrpc.AssemblyInfoInputs.cache
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingGrpc\obj\Debug\net10.0\ParkingGrpc.AssemblyInfo.cs
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingGrpc\obj\Debug\net10.0\ParkingGrpc.csproj.CoreCompileInputs.cache
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingGrpc\obj\Debug\net10.0\ParkingGrpc.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingGrpc\obj\Debug\net10.0\ParkingGrpc.sourcelink.json
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingGrpc\bin\Debug\net10.0\ParkingConsole.deps.json
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingGrpc\bin\Debug\net10.0\ParkingConsole.runtimeconfig.json
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingGrpc\bin\Debug\net10.0\ParkingConsole.exe
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingGrpc\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingGrpc\bin\Debug\net10.0\appsettings.json
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingGrpc\bin\Debug\net10.0\ParkingGrpc.staticwebassets.endpoints.json
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingGrpc\bin\Debug\net10.0\ParkingGrpc.exe
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingGrpc\bin\Debug\net10.0\ParkingGrpc.deps.json
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingGrpc\bin\Debug\net10.0\ParkingGrpc.runtimeconfig.json
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingGrpc\bin\Debug\net10.0\ParkingGrpc.dll
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingGrpc\bin\Debug\net10.0\ParkingGrpc.pdb
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingGrpc\bin\Debug\net10.0\Google.Protobuf.dll
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingGrpc\bin\Debug\net10.0\Grpc.AspNetCore.Server.dll
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingGrpc\bin\Debug\net10.0\Grpc.AspNetCore.Server.ClientFactory.dll
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingGrpc\bin\Debug\net10.0\Grpc.Core.Api.dll
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingGrpc\bin\Debug\net10.0\Grpc.Net.Client.dll
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingGrpc\bin\Debug\net10.0\Grpc.Net.ClientFactory.dll
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingGrpc\bin\Debug\net10.0\Grpc.Net.Common.dll
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingGrpc\bin\Debug\net10.0\ParkingConsole.dll
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingGrpc\bin\Debug\net10.0\ParkingConsole.pdb
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingGrpc\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingGrpc\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingGrpc\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingGrpc\obj\Debug\net10.0\scopedcss\bundle\ParkingGrpc.styles.css
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingGrpc\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingGrpc\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingGrpc\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingGrpc\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingGrpc\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingGrpc\obj\Debug\net10.0\ParkingG.6F619147.Up2Date
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingGrpc\obj\Debug\net10.0\ParkingGrpc.dll
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingGrpc\obj\Debug\net10.0\refint\ParkingGrpc.dll
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingGrpc\obj\Debug\net10.0\ParkingGrpc.pdb
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingGrpc\obj\Debug\net10.0\ParkingGrpc.genruntimeconfig.cache
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingGrpc\obj\Debug\net10.0\ref\ParkingGrpc.dll
+C:\Users\Safe maryem\source\repos\ParkingIoT\ParkingGrpc\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ParkingGrpc\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ParkingGrpc\bin\Debug\net10.0\appsettings.json
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ParkingGrpc\bin\Debug\net10.0\ParkingGrpc.staticwebassets.endpoints.json
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ParkingGrpc\bin\Debug\net10.0\ParkingConsole.deps.json
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ParkingGrpc\bin\Debug\net10.0\ParkingConsole.runtimeconfig.json
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ParkingGrpc\bin\Debug\net10.0\ParkingConsole.exe
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ParkingGrpc\bin\Debug\net10.0\ParkingGrpc.exe
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ParkingGrpc\bin\Debug\net10.0\ParkingGrpc.deps.json
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ParkingGrpc\bin\Debug\net10.0\ParkingGrpc.runtimeconfig.json
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ParkingGrpc\bin\Debug\net10.0\ParkingGrpc.dll
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ParkingGrpc\bin\Debug\net10.0\ParkingGrpc.pdb
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ParkingGrpc\bin\Debug\net10.0\Google.Protobuf.dll
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ParkingGrpc\bin\Debug\net10.0\Grpc.AspNetCore.Server.dll
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ParkingGrpc\bin\Debug\net10.0\Grpc.AspNetCore.Server.ClientFactory.dll
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ParkingGrpc\bin\Debug\net10.0\Grpc.Core.Api.dll
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ParkingGrpc\bin\Debug\net10.0\Grpc.Net.Client.dll
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ParkingGrpc\bin\Debug\net10.0\Grpc.Net.ClientFactory.dll
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ParkingGrpc\bin\Debug\net10.0\Grpc.Net.Common.dll
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ParkingGrpc\bin\Debug\net10.0\ParkingConsole.dll
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ParkingGrpc\bin\Debug\net10.0\ParkingConsole.pdb
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ParkingGrpc\obj\Debug\net10.0\ParkingGrpc.csproj.AssemblyReference.cache
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ParkingGrpc\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ParkingGrpc\obj\Debug\net10.0\ParkingGrpc.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ParkingGrpc\obj\Debug\net10.0\ParkingGrpc.AssemblyInfoInputs.cache
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ParkingGrpc\obj\Debug\net10.0\ParkingGrpc.AssemblyInfo.cs
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ParkingGrpc\obj\Debug\net10.0\ParkingGrpc.csproj.CoreCompileInputs.cache
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ParkingGrpc\obj\Debug\net10.0\ParkingGrpc.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ParkingGrpc\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ParkingGrpc\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ParkingGrpc\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ParkingGrpc\obj\Debug\net10.0\scopedcss\bundle\ParkingGrpc.styles.css
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ParkingGrpc\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ParkingGrpc\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ParkingGrpc\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ParkingGrpc\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ParkingGrpc\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ParkingGrpc\obj\Debug\net10.0\ParkingG.6F619147.Up2Date
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ParkingGrpc\obj\Debug\net10.0\ParkingGrpc.dll
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ParkingGrpc\obj\Debug\net10.0\refint\ParkingGrpc.dll
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ParkingGrpc\obj\Debug\net10.0\ParkingGrpc.pdb
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ParkingGrpc\obj\Debug\net10.0\ParkingGrpc.genruntimeconfig.cache
+C:\Users\amine\OneDrive\Documents\hafedh bok\wetransfer_parkingiot_2026-05-20_2349\ParkingIoT\ParkingGrpc\obj\Debug\net10.0\ref\ParkingGrpc.dll
+C:\Users\nouri\Desktop\parking_iot-main\ParkingGrpc\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\nouri\Desktop\parking_iot-main\ParkingGrpc\bin\Debug\net10.0\appsettings.json
+C:\Users\nouri\Desktop\parking_iot-main\ParkingGrpc\bin\Debug\net10.0\ParkingGrpc.staticwebassets.endpoints.json
+C:\Users\nouri\Desktop\parking_iot-main\ParkingGrpc\bin\Debug\net10.0\ParkingConsole.deps.json
+C:\Users\nouri\Desktop\parking_iot-main\ParkingGrpc\bin\Debug\net10.0\ParkingConsole.runtimeconfig.json
+C:\Users\nouri\Desktop\parking_iot-main\ParkingGrpc\bin\Debug\net10.0\ParkingConsole.exe
+C:\Users\nouri\Desktop\parking_iot-main\ParkingGrpc\bin\Debug\net10.0\ParkingGrpc.exe
+C:\Users\nouri\Desktop\parking_iot-main\ParkingGrpc\bin\Debug\net10.0\ParkingGrpc.deps.json
+C:\Users\nouri\Desktop\parking_iot-main\ParkingGrpc\bin\Debug\net10.0\ParkingGrpc.runtimeconfig.json
+C:\Users\nouri\Desktop\parking_iot-main\ParkingGrpc\bin\Debug\net10.0\ParkingGrpc.dll
+C:\Users\nouri\Desktop\parking_iot-main\ParkingGrpc\bin\Debug\net10.0\ParkingGrpc.pdb
+C:\Users\nouri\Desktop\parking_iot-main\ParkingGrpc\bin\Debug\net10.0\Google.Protobuf.dll
+C:\Users\nouri\Desktop\parking_iot-main\ParkingGrpc\bin\Debug\net10.0\Grpc.AspNetCore.Server.dll
+C:\Users\nouri\Desktop\parking_iot-main\ParkingGrpc\bin\Debug\net10.0\Grpc.AspNetCore.Server.ClientFactory.dll
+C:\Users\nouri\Desktop\parking_iot-main\ParkingGrpc\bin\Debug\net10.0\Grpc.Core.Api.dll
+C:\Users\nouri\Desktop\parking_iot-main\ParkingGrpc\bin\Debug\net10.0\Grpc.Net.Client.dll
+C:\Users\nouri\Desktop\parking_iot-main\ParkingGrpc\bin\Debug\net10.0\Grpc.Net.ClientFactory.dll
+C:\Users\nouri\Desktop\parking_iot-main\ParkingGrpc\bin\Debug\net10.0\Grpc.Net.Common.dll
+C:\Users\nouri\Desktop\parking_iot-main\ParkingGrpc\bin\Debug\net10.0\ParkingConsole.dll
+C:\Users\nouri\Desktop\parking_iot-main\ParkingGrpc\bin\Debug\net10.0\ParkingConsole.pdb
+C:\Users\nouri\Desktop\parking_iot-main\ParkingGrpc\obj\Debug\net10.0\ParkingGrpc.csproj.AssemblyReference.cache
+C:\Users\nouri\Desktop\parking_iot-main\ParkingGrpc\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\nouri\Desktop\parking_iot-main\ParkingGrpc\obj\Debug\net10.0\ParkingGrpc.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nouri\Desktop\parking_iot-main\ParkingGrpc\obj\Debug\net10.0\ParkingGrpc.AssemblyInfoInputs.cache
+C:\Users\nouri\Desktop\parking_iot-main\ParkingGrpc\obj\Debug\net10.0\ParkingGrpc.AssemblyInfo.cs
+C:\Users\nouri\Desktop\parking_iot-main\ParkingGrpc\obj\Debug\net10.0\ParkingGrpc.csproj.CoreCompileInputs.cache
+C:\Users\nouri\Desktop\parking_iot-main\ParkingGrpc\obj\Debug\net10.0\ParkingGrpc.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\nouri\Desktop\parking_iot-main\ParkingGrpc\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\nouri\Desktop\parking_iot-main\ParkingGrpc\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\nouri\Desktop\parking_iot-main\ParkingGrpc\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\nouri\Desktop\parking_iot-main\ParkingGrpc\obj\Debug\net10.0\scopedcss\bundle\ParkingGrpc.styles.css
+C:\Users\nouri\Desktop\parking_iot-main\ParkingGrpc\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\nouri\Desktop\parking_iot-main\ParkingGrpc\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\nouri\Desktop\parking_iot-main\ParkingGrpc\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\nouri\Desktop\parking_iot-main\ParkingGrpc\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\nouri\Desktop\parking_iot-main\ParkingGrpc\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\nouri\Desktop\parking_iot-main\ParkingGrpc\obj\Debug\net10.0\ParkingG.6F619147.Up2Date
+C:\Users\nouri\Desktop\parking_iot-main\ParkingGrpc\obj\Debug\net10.0\ParkingGrpc.dll
+C:\Users\nouri\Desktop\parking_iot-main\ParkingGrpc\obj\Debug\net10.0\refint\ParkingGrpc.dll
+C:\Users\nouri\Desktop\parking_iot-main\ParkingGrpc\obj\Debug\net10.0\ParkingGrpc.pdb
+C:\Users\nouri\Desktop\parking_iot-main\ParkingGrpc\obj\Debug\net10.0\ParkingGrpc.genruntimeconfig.cache
+C:\Users\nouri\Desktop\parking_iot-main\ParkingGrpc\obj\Debug\net10.0\ref\ParkingGrpc.dll
